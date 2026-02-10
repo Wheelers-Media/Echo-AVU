@@ -4,6 +4,13 @@
 
 @layer utilities {
   .text-shadow {
-    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@layer base {
+  body {
+    background-color: #000000;
+    color: #CCCCCC;
   }
 }

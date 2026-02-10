@@ -1,12 +1,34 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Echo AVU | Grande Prairie's Premier Integration Experts</title>
+    <title>Visit Showroom | Echo AVU | Grande Prairie</title>
     <meta name="description"
-        content="Visit our Grande Prairie showroom or schedule a consultation. Expert advice on home automation, car audio, and marine entertainment." />
+        content="Visit the Echo AVU showroom in Grande Prairie. Experience premium audio, custom theater design, and smart home integration." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#000000',
+                        carbon: '#0A0A0A',
+                        edge: '#1F1F1F',
+                        echoRed: '#D60000',
+                        echoBlue: '#2563EB',
+                        textMain: '#FFFFFF',
+                        textBody: '#CCCCCC',
+                    },
+                    fontFamily: {
+                        heading: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,8 +37,24 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- Favicon (Placeholder) -->
     <link rel="icon" type="image/png" href="/Echo-Avu-White.png" />
+    <style>
+        .grid-bg {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .map-container {
+            filter: grayscale(1) invert(1) contrast(1.2);
+            /* Fallback filter if API styles fail or as a base layer */
+        }
+
+        /* Override Google Map internal styles if needed for smooth feel */
+        #map .gm-style {
+            font-family: 'Inter', sans-serif !important;
+        }
+    </style>
 </head>
 
 <body class="bg-void text-textBody font-body antialiased selection:bg-echoRed selection:text-white">
@@ -25,29 +63,55 @@
         <nav
             class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
             <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-                <!-- Logo -->
-                <a href="index.html" class="block group">
-                    <img src="/Echo-Avu-White.png" alt="Echo AVU Bespoke Integration"
+                <a href="/index.html" class="block group">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
                         class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
                 </a>
-
-                <!-- Navigation Links -->
                 <div class="hidden md:flex items-center gap-8">
-                    <a href="index.html"
-                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home</a>
-                    <a href="#"
-                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Residential</a>
-                    <a href="#"
-                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Automotive</a>
-                    <a href="#"
-                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine</a>
-                    <a href="#"
-                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Commercial</a>
-                    <a href="contact.html"
-                        class="text-sm font-medium text-white hover:text-gray-200 transition-colors duration-300">Contact</a>
-                </div>
+                    <a href="/car-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
+                        Audio</a>
+                    <a href="/marine-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
+                        Audio</a>
+                    <a href="/tv-video.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
+                        Video</a>
+                    <a href="/home-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
+                        Audio</a>
+                    <a href="/brands.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
 
-                <!-- Mobile Menu Button (Placeholder) -->
+                    <!-- Services Dropdown -->
+                    <div class="relative group">
+                        <a href="/services.html"
+                            class="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300 focus:outline-none">
+                            Services
+                            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                            <div class="py-2">
+                                <a href="/services-residential.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
+                                <a href="/services-office.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Office
+                                    / Boardroom</a>
+                                <a href="/services-retail.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
+                                    / Restaurants</a>
+                                <a href="/services-car-audio.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
+                                    Audio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <button class="md:hidden text-white p-2">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                         stroke="currentColor" class="w-6 h-6">
@@ -58,233 +122,521 @@
             </div>
         </nav>
 
-        <!-- SECTION A: PAGE HEADER -->
-        <section class="pt-32 pb-16 px-6 bg-void text-center">
-            <h1 class="font-heading font-extrabold text-4xl md:text-6xl text-white mb-6">Start Your Transformation.</h1>
-            <p class="font-body text-lg text-gray-400 max-w-2xl mx-auto font-light">
-                Visit our Grande Prairie showroom or send us a message to begin.
-            </p>
-        </section>
+        <!-- SECTION 1: HERO (Split Screen) -->
+        <section class="relative pt-20 flex flex-col lg:flex-row min-h-[90vh] bg-void">
+            <!-- Left Column: Contact Info -->
+            <div class="w-full lg:w-1/2 p-12 lg:p-24 flex flex-col justify-center relative z-10">
+                <div class="absolute inset-0 grid-bg opacity-20 pointer-events-none"></div>
+                <div class="relative">
+                    <span
+                        class="inline-block px-4 py-1.5 bg-echoRed text-white text-[10px] font-bold uppercase tracking-[0.3em] mb-8">Showroom</span>
+                    <h1 class="font-heading font-extrabold text-5xl md:text-7xl text-white mb-8 leading-tight">Visit the
+                        <br /><span class="text-echoRed italic uppercase">Showroom.</span>
+                    </h1>
 
-        <!-- SECTION B: SPLIT GRID -->
-        <section class="px-6 pb-24">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
-
-                <!-- COLUMN 1: THE SHOWROOM -->
-                <div class="bg-carbon p-8 rounded-xl border border-edge h-fit">
-                    <div class="mb-8">
-                        <h3 class="text-white font-heading font-bold text-xl mb-4 flex items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="text-echoBlue">
-                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg>
-                            Head Office & Showroom
-                        </h3>
-                        <p class="text-gray-400 text-sm mb-2">11101-100 St, Grande Prairie, AB, T8V 2N2</p>
-                        <a href="#" class="text-white text-sm underline hover:text-gray-300 transition-colors">Get
-                            Directions</a>
-                    </div>
-
-                    <div class="mb-8 space-y-4">
-                        <div>
-                            <h4 class="text-gray-500 text-xs uppercase tracking-wider font-bold mb-1">Phone</h4>
-                            <a href="tel:7805381333"
-                                class="text-2xl text-white font-bold hover:text-echoBlue transition-colors">780.538.1333</a>
-                        </div>
-                        <div>
-                            <h4 class="text-gray-500 text-xs uppercase tracking-wider font-bold mb-1">Email</h4>
-                            <a href="mailto:sales@echoavu.ca"
-                                class="text-lg text-white hover:text-echoBlue transition-colors">sales@echoavu.ca</a>
-                        </div>
-                    </div>
-
-                    <div class="mb-8">
-                        <h4 class="text-gray-500 text-xs uppercase tracking-wider font-bold mb-4">Hours of Operation
-                        </h4>
-                        <div class="space-y-2 text-sm">
-                            <div class="flex justify-between border-b border-white/5 pb-2">
-                                <span class="text-white">Monday - Friday</span>
-                                <span class="text-gray-400">8:30 AM - 6:00 PM</span>
-                            </div>
-                            <div class="flex justify-between border-b border-white/5 pb-2">
-                                <span class="text-white">Saturday</span>
-                                <span class="text-gray-400">9:30 AM - 5:00 PM</span>
-                            </div>
-                            <div class="flex justify-between pt-1">
-                                <span class="text-white">Sunday</span>
-                                <span class="text-gray-500">Closed</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Map Placeholder -->
-                    <div
-                        class="w-full aspect-video bg-edge rounded-lg flex items-center justify-center grayscale opacity-50 border border-white/5">
-                        <span class="text-gray-500 text-sm flex items-center gap-2">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
-                                <line x1="8" x2="8" y1="2" y2="18" />
-                                <line x1="16" x2="16" y1="6" y2="22" />
-                            </svg>
-                            Interactive Map Loading...
-                        </span>
-                    </div>
-                </div>
-
-                <!-- COLUMN 2: THE COMMISSION (FORM) -->
-                <div class="bg-void p-0">
-                    <h2 class="font-heading font-bold text-3xl text-white mb-8">Tell Us About Your Vision.</h2>
-
-                    <form class="space-y-6">
-                        <!-- Name -->
-                        <div class="space-y-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">Full Name</label>
-                            <input type="text"
-                                class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-white focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
-                                placeholder="Enter your name">
-                        </div>
-
-                        <!-- Email & Phone -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div class="space-y-2">
-                                <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">Email
-                                    Address</label>
-                                <input type="email"
-                                    class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-white focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
-                                    placeholder="name@example.com">
+                    <div class="space-y-12 max-w-md">
+                        <!-- Address & Location -->
+                        <div class="flex gap-6">
+                            <div
+                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
                             </div>
                             <div class="space-y-2">
-                                <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">Phone
-                                    Number</label>
-                                <input type="tel"
-                                    class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-white focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
-                                    placeholder="780-555-0100">
+                                <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Location
+                                </h3>
+                                <p class="text-white text-lg font-body leading-relaxed">11101 – 100 St,<br />Grande
+                                    Prairie, AB T8V 2N2</p>
                             </div>
                         </div>
 
-                        <!-- City -->
-                        <div class="space-y-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">City /
-                                Location</label>
-                            <input type="text"
-                                class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-white focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
-                                placeholder="e.g. Grande Prairie, Clairmont">
-                        </div>
-
-                        <!-- Project Interest -->
-                        <div class="space-y-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">Project
-                                Interest</label>
-                            <div class="relative">
-                                <select
-                                    class="w-full bg-edge border border-transparent rounded-lg p-4 text-white appearance-none focus:border-white focus:outline-none focus:ring-0 transition-colors cursor-pointer">
-                                    <option>Home Audio / Theater</option>
-                                    <option>Car Audio / Remote Start</option>
-                                    <option>Marine / Powersports</option>
-                                    <option>Security / Surveillance</option>
-                                    <option>Commercial Solutions</option>
-                                    <option>Other</option>
-                                </select>
-                                <!-- Custom Arrow -->
-                                <div
-                                    class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
-                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M19 9l-7 7-7-7" />
-                                    </svg>
+                        <!-- Contact Details -->
+                        <div class="flex gap-6">
+                            <div
+                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </div>
+                            <div class="space-y-2 flex-grow">
+                                <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Contact
+                                </h3>
+                                <div class="space-y-1">
+                                    <a href="tel:7805381333"
+                                        class="block text-white text-xl font-bold hover:text-echoRed transition-colors tracking-tight">(780)
+                                        538-1333</a>
+                                    <a href="mailto:sales@avu.ca"
+                                        class="block text-gray-400 hover:text-white transition-colors underline underline-offset-8">sales@avu.ca</a>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Message -->
-                        <div class="space-y-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-500 font-bold">How can we
-                                help?</label>
-                            <textarea
-                                class="w-full h-32 bg-edge border border-transparent rounded-lg p-4 text-white focus:border-white focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
-                                placeholder="Tell us about your project requirements..."></textarea>
+                        <!-- Business Hours -->
+                        <div class="flex gap-6">
+                            <div
+                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div class="space-y-4 flex-grow">
+                                <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Hours</h3>
+                                <div class="grid grid-cols-2 gap-y-2 text-sm">
+                                    <span class="text-gray-400">Mon - Fri</span>
+                                    <span class="text-white font-bold">9:00am - 6:00pm</span>
+                                    <span class="text-gray-400">Sat</span>
+                                    <span class="text-white font-bold">10:00am - 5:00pm</span>
+                                    <span class="text-gray-400">Sun</span>
+                                    <span class="text-echoRed font-bold uppercase">Closed</span>
+                                </div>
+                            </div>
                         </div>
 
-                        <!-- Submit Button -->
-                        <button type="submit"
-                            class="w-full bg-white hover:bg-gray-200 text-black font-bold py-4 rounded-lg mt-4 uppercase tracking-wide text-sm transition-transform active:scale-95 shadow-lg">
-                            Send Message
-                        </button>
+                        <!-- Social Links -->
+                        <div class="pt-4 flex gap-6">
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-carbon border border-edge flex items-center justify-center text-gray-400 hover:text-white hover:bg-echoRed hover:border-echoRed transition-all duration-300">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-carbon border border-edge flex items-center justify-center text-gray-400 hover:text-white hover:bg-echoRed hover:border-echoRed transition-all duration-300">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c.796 0 1.441.645 1.441 1.44s-.645 1.44-1.441 1.44c-.795 0-1.439-.645-1.439-1.44s.644-1.44 1.439-1.44z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-                    </form>
+            <!-- Right Column: The Dark Map -->
+            <div class="w-full lg:w-1/2 min-h-[500px] lg:h-auto overflow-hidden relative border-l border-edge">
+                <div id="map" class="absolute inset-0 w-full h-full grayscale-0"></div>
+                <!-- Interactive Overlay (Optional for feel) -->
+                <div class="absolute inset-x-0 bottom-0 p-8 z-10 pointer-events-none">
+                    <div
+                        class="inline-flex items-center gap-3 px-6 py-3 bg-black/80 backdrop-blur-md border border-white/10 rounded-full text-xs text-white/70">
+                        <div class="w-2 h-2 rounded-full bg-echoRed animate-pulse"></div>
+                        Live Showroom Status: Open
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: LEAVE A MESSAGE FORM -->
+        <section class="bg-carbon py-24 px-6">
+            <div class="max-w-xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2
+                        class="font-heading font-extrabold text-3xl md:text-5xl text-white mb-4 uppercase tracking-tight">
+                        Start a <span class="text-echoRed italic">Conversation.</span></h2>
+                    <p class="text-gray-400 font-light">Tell us about your project and our specialists will reach out.
+                    </p>
                 </div>
 
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Full
+                                Name</label>
+                            <input type="text" placeholder="John Doe"
+                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Email
+                                Address</label>
+                            <input type="email" placeholder="john@example.com"
+                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Phone
+                                Number</label>
+                            <input type="tel" placeholder="(780) 555-1212"
+                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Inquiry
+                                Topic</label>
+                            <select
+                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors appearance-none cursor-pointer">
+                                <option>Home Theater Design</option>
+                                <option>Car Audio Installation</option>
+                                <option>Smart Home Automation</option>
+                                <option>General Inquiry</option>
+                                <option>Service & Support</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Project
+                            Details</label>
+                        <textarea rows="5" placeholder="Tell us what you're dreaming of..."
+                            class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600 resize-none"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-echoRed py-5 rounded-lg text-white font-bold uppercase tracking-[0.2em] text-sm hover:bg-red-700 transition-all duration-300 transform active:scale-[0.98] shadow-lg shadow-red-900/20">
+                        Send Message
+                    </button>
+                    <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest">Typical response time:
+                        <span class="text-white">Under 2 hours</span>
+                    </p>
+                </form>
             </div>
         </section>
 
         <!-- FOOTER -->
-        <footer class="bg-void border-t border-edge pt-20 pb-10">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
-                    <!-- Col 1: Brand -->
-                    <div class="space-y-6">
-                        <img src="/Echo-Avu-White.png" alt="Echo AVU" class="h-8 w-auto opacity-70">
-                        <p class="text-gray-500 text-sm leading-relaxed max-w-xs">
-                            Designing and installing Grande Prairie's most sophisticated smart home and entertainment
-                            systems since
-                            2010.
-                        </p>
-                    </div>
+<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
 
-                    <!-- Col 2: Quick Links -->
-                    <div>
-                        <h4 class="text-white font-bold mb-6">Explore</h4>
-                        <ul class="space-y-4 text-sm text-gray-500">
-                            <li><a href="#" class="hover:text-echoBlue transition-colors">Residential Services</a></li>
-                            <li><a href="#" class="hover:text-echoBlue transition-colors">Commercial Solutions</a></li>
-                            <li><a href="#" class="hover:text-echoBlue transition-colors">Our Portfolio</a></li>
-                            <li><a href="#" class="hover:text-echoBlue transition-colors">Career Opportunities</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- Col 3: Contact -->
-                    <div>
-                        <h4 class="text-white font-bold mb-6">Contact</h4>
-                        <ul class="space-y-4 text-sm text-gray-500">
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-gray-600 mt-0.5" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                                <span>9999 100 Ave,<br>Grande Prairie, AB T8V 0V0</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                                </svg>
-                                <a href="mailto:hello@echoavu.ca"
-                                    class="hover:text-white transition-colors">hello@echoavu.ca</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Copyright -->
-                <div
-                    class="border-t border-edge pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600 gap-4">
-                    <p>&copy; 2024 Echo Audio Video Unlimited. All rights reserved.</p>
-                    <div class="flex gap-6">
-                        <a href="#" class="hover:text-gray-400">Privacy Policy</a>
-                        <a href="#" class="hover:text-gray-400">Terms of Service</a>
-                    </div>
+            <!-- COLUMN 1: BRAND IDENTITY -->
+            <div class="space-y-6">
+                <a href="/index.html" class="block">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
+                </a>
+                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
                 </div>
             </div>
-        </footer>
+
+            <!-- COLUMN 2: DEPARTMENTS -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                <ul class="space-y-3">
+                    <li><a href="/car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                            Starters</a></li>
+                    <li><a href="/marine-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                            Powersports</a></li>
+                    <li><a href="/home-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                            Hi-Fi</a></li>
+                    <li><a href="/tv-video.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
+                    <li><a href="/brands.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: SERVICES -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="/services-residential.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                            Integration</a></li>
+                    <li><a href="/services-office.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                            Boardroom</a></li>
+                    <li><a href="/services-retail.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                            Hospitality</a></li>
+                    <li><a href="/services-car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
+                            Fabrication</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4: CLIENT CARE -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-3">
+                    <li><a href="/financing.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                            Application</a></li>
+                    <li><a href="/protection-plan.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                            Protection</a></li>
+                    <li><a href="/return-policy.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
+                    </li>
+                    <li><a href="/privacy-statement.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                            Statement</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 5: VISIT US -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                <ul class="space-y-3 mb-6">
+                    <li><a href="/about.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
+                    </li>
+                    <li><a href="/contact.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
+                    </li>
+                </ul>
+                <div class="h-px bg-white/10 w-full mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">11101 – 100 St</p>
+                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
+                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                            Directions</a>
+                    </div>
+                    <a href="tel:7805381333"
+                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                        538-1333</a>
+                </div>
+            </div>
+
+        </div>
     </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bg-black border-t border-edge py-8">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    </div>
+
+    <!-- MAP SCRIPT -->
+    <script>
+        function initMap() {
+            // Map Options
+            var options = {
+                zoom: 16,
+                center: { lat: 55.18045292845542, lng: -118.79430482969474 }, // Precise Store Location
+                disableDefaultUI: true, // cleaner look for premium feel
+                zoomControl: true,
+                styles: [
+                    {
+                        "featureType": "all",
+                        "elementType": "labels",
+                        "stylers": [
+                            { "visibility": "on" }
+                        ]
+                    },
+                    {
+                        "featureType": "all",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "saturation": 36 },
+                            { "color": "#000000" },
+                            { "lightness": 40 }
+                        ]
+                    },
+                    {
+                        "featureType": "all",
+                        "elementType": "labels.text.stroke",
+                        "stylers": [
+                            { "visibility": "on" },
+                            { "color": "#000000" },
+                            { "lightness": 16 }
+                        ]
+                    },
+                    {
+                        "featureType": "all",
+                        "elementType": "labels.icon",
+                        "stylers": [
+                            { "visibility": "off" }
+                        ]
+                    },
+                    {
+                        "featureType": "administrative",
+                        "elementType": "geometry.fill",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 20 }
+                        ]
+                    },
+                    {
+                        "featureType": "administrative",
+                        "elementType": "geometry.stroke",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 17 },
+                            { "weight": 1.2 }
+                        ]
+                    },
+                    {
+                        "featureType": "administrative.locality",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "color": "#c4c4c4" }
+                        ]
+                    },
+                    {
+                        "featureType": "administrative.neighborhood",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "color": "#707070" }
+                        ]
+                    },
+                    {
+                        "featureType": "landscape",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 20 }
+                        ]
+                    },
+                    {
+                        "featureType": "poi",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 21 },
+                            { "visibility": "on" }
+                        ]
+                    },
+                    {
+                        "featureType": "poi.business",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "visibility": "on" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.highway",
+                        "elementType": "geometry.fill",
+                        "stylers": [
+                            { "color": "#be2026" },
+                            { "lightness": "0" },
+                            { "visibility": "on" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.highway",
+                        "elementType": "geometry.stroke",
+                        "stylers": [
+                            { "visibility": "off" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.highway",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "visibility": "off" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.highway",
+                        "elementType": "labels.text.stroke",
+                        "stylers": [
+                            { "visibility": "off" },
+                            { "hue": "#ff000a" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.arterial",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 18 }
+                        ]
+                    },
+                    {
+                        "featureType": "road.arterial",
+                        "elementType": "geometry.fill",
+                        "stylers": [
+                            { "color": "#575757" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.arterial",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "color": "#ffffff" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.arterial",
+                        "elementType": "labels.text.stroke",
+                        "stylers": [
+                            { "color": "#2c2c2c" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.local",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 16 }
+                        ]
+                    },
+                    {
+                        "featureType": "road.local",
+                        "elementType": "labels.text.fill",
+                        "stylers": [
+                            { "color": "#999999" }
+                        ]
+                    },
+                    {
+                        "featureType": "road.local",
+                        "elementType": "labels.text.stroke",
+                        "stylers": [
+                            { "saturation": "-52" }
+                        ]
+                    },
+                    {
+                        "featureType": "transit",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 19 }
+                        ]
+                    },
+                    {
+                        "featureType": "water",
+                        "elementType": "geometry",
+                        "stylers": [
+                            { "color": "#000000" },
+                            { "lightness": 17 }
+                        ]
+                    }
+                ]
+            };
+
+            // Render Map
+            var map = new google.maps.Map(document.getElementById('map'), options);
+
+            // Add Marker for Echo AVU
+            var marker = new google.maps.Marker({
+                position: { lat: 55.18045292845542, lng: -118.79430482969474 },
+                map: map,
+                title: 'Echo Audio Video Unlimited',
+                icon: 'http://maps.google.com/mapfiles/ms/icons/red-dot.png' // Red marker
+            });
+        }
+    </script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDloOhFIuY096-eUa_aNi87nq46lN4093o&callback=initMap"
+        async defer></script>
     <script type="module" src="/main.js"></script>
 </body>
 

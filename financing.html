@@ -1,0 +1,448 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financing | Echo AVU | Bespoke Smart Home Integration</title>
+    <meta name="description"
+        content="Flexible payment plans for your audio/video and automation projects. Powered by Fairstone." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#000000',
+                        carbon: '#0A0A0A',
+                        edge: '#1F1F1F',
+                        echoRed: '#D60000',
+                        echoBlue: '#2563EB',
+                        textMain: '#FFFFFF',
+                        textBody: '#CCCCCC',
+                    },
+                    fontFamily: {
+                        heading: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="/Echo-Avu-White.png" />
+</head>
+
+<body class="bg-void text-textBody font-body antialiased selection:bg-echoRed selection:text-white"
+    style="background-color: #000000;">
+    <div id="app">
+        <!-- NAVBAR -->
+        <nav
+            class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <a href="/index.html" class="block group">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="/car-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
+                        Audio</a>
+                    <a href="/marine-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
+                        Audio</a>
+                    <a href="/tv-video.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
+                        Video</a>
+                    <a href="/home-audio.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
+                        Audio</a>
+                    <a href="/brands.html"
+                        class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
+
+                    <!-- Services Dropdown -->
+                    <div class="relative group">
+                        <a href="/services.html"
+                            class="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300 focus:outline-none">
+                            Services
+                            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <!-- Dropdown Menu -->
+                        <div
+                            class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                            <div class="py-2">
+                                <a href="/services-residential.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
+                                <a href="/services-office.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Office
+                                    / Boardroom</a>
+                                <a href="/services-retail.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
+                                    / Restaurants</a>
+                                <a href="/services-car-audio.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
+                                    Audio</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="md:hidden text-white p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- SECTION 1: HERO (The Hook) -->
+        <section class="relative pt-40 pb-20 flex items-center justify-center overflow-hidden bg-void">
+            <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+                <h1 class="font-heading font-extrabold text-5xl md:text-7xl text-white mb-6 uppercase tracking-tight">
+                    Dream Big. <span class="text-echoRed">Pay Later.</span>
+                </h1>
+                <p
+                    class="font-body text-lg md:text-xl text-textBody max-w-2xl mx-auto mb-10 font-light tracking-wide leading-relaxed">
+                    Turn your audio/video dreams into reality today with flexible payment plans powered by Fairstone.
+                </p>
+                <div class="flex justify-center">
+                    <img src="/assets/brands/fairstone.png" alt="Fairstone Logo"
+                        class="h-16 w-auto object-contain brightness-0 invert opacity-90">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THE APPLICATION FORM -->
+        <section class="bg-void py-20 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div
+                    class="max-w-2xl mx-auto bg-carbon p-8 md:p-10 rounded-xl border border-edge shadow-2xl relative overflow-hidden">
+                    <!-- Subtle Glow -->
+                    <div
+                        class="absolute top-0 right-0 w-64 h-64 bg-echoRed/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none">
+                    </div>
+
+                    <div class="text-center mb-10 relative z-10">
+                        <h2 class="font-heading font-bold text-3xl text-white mb-2">Pre-Qualify Now</h2>
+                        <p class="text-gray-400 text-sm">Fill out the form below to start your application.</p>
+                    </div>
+
+                    <form class="space-y-6 relative z-10">
+                        <!-- Name: First & Last -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2 group">
+                                <label
+                                    class="block text-xs uppercase tracking-wider text-gray-500 font-bold transition-colors group-focus-within:text-echoRed">First
+                                    Name</label>
+                                <input type="text" required
+                                    class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-echoRed focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
+                                    placeholder="John">
+                            </div>
+                            <div class="space-y-2 group">
+                                <label
+                                    class="block text-xs uppercase tracking-wider text-gray-500 font-bold transition-colors group-focus-within:text-echoRed">Last
+                                    Name</label>
+                                <input type="text" required
+                                    class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-echoRed focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
+                                    placeholder="Doe">
+                            </div>
+                        </div>
+
+                        <!-- Contact: Email -->
+                        <div class="space-y-2 group">
+                            <label
+                                class="block text-xs uppercase tracking-wider text-gray-500 font-bold transition-colors group-focus-within:text-echoRed">Email
+                                Address</label>
+                            <input type="email" required
+                                class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-echoRed focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
+                                placeholder="john@example.com">
+                        </div>
+
+                        <!-- Location: City -->
+                        <div class="space-y-2 group">
+                            <label
+                                class="block text-xs uppercase tracking-wider text-gray-500 font-bold transition-colors group-focus-within:text-echoRed">Which
+                                City Are You Located?</label>
+                            <input type="text" required
+                                class="w-full bg-edge border border-transparent rounded-lg p-4 text-white focus:border-echoRed focus:outline-none focus:ring-0 transition-colors placeholder-gray-600"
+                                placeholder="Grande Prairie">
+                        </div>
+
+                        <!-- Payment Plan Preference -->
+                        <div class="space-y-4">
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 font-bold">Payment Plan
+                                Preference</label>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <label
+                                    class="relative flex items-center p-4 bg-edge rounded-lg border border-transparent cursor-pointer hover:border-echoRed transition-all group has-[:checked]:border-echoRed has-[:checked]:bg-echoRed/5">
+                                    <input type="radio" name="plan" value="3_months" class="sr-only" checked>
+                                    <div
+                                        class="w-5 h-5 border-2 border-gray-600 rounded-full flex items-center justify-center transition-colors group-hover:border-echoRed group-has-[:checked]:border-echoRed">
+                                        <div
+                                            class="w-2.5 h-2.5 bg-echoRed rounded-full opacity-0 transition-opacity group-has-[:checked]:opacity-100">
+                                        </div>
+                                    </div>
+                                    <span class="ml-3 text-sm text-gray-300 group-has-[:checked]:text-white">3 Months
+                                        (No Interest)</span>
+                                </label>
+
+                                <label
+                                    class="relative flex items-center p-4 bg-edge rounded-lg border border-transparent cursor-pointer hover:border-echoRed transition-all group has-[:checked]:border-echoRed has-[:checked]:bg-echoRed/5">
+                                    <input type="radio" name="plan" value="6_months" class="sr-only">
+                                    <div
+                                        class="w-5 h-5 border-2 border-gray-600 rounded-full flex items-center justify-center transition-colors group-hover:border-echoRed group-has-[:checked]:border-echoRed">
+                                        <div
+                                            class="w-2.5 h-2.5 bg-echoRed rounded-full opacity-0 transition-opacity group-has-[:checked]:opacity-100">
+                                        </div>
+                                    </div>
+                                    <span class="ml-3 text-sm text-gray-300 group-has-[:checked]:text-white">6
+                                        Months</span>
+                                </label>
+
+                                <label
+                                    class="relative flex items-center p-4 bg-edge rounded-lg border border-transparent cursor-pointer hover:border-echoRed transition-all group has-[:checked]:border-echoRed has-[:checked]:bg-echoRed/5">
+                                    <input type="radio" name="plan" value="12_months" class="sr-only">
+                                    <div
+                                        class="w-5 h-5 border-2 border-gray-600 rounded-full flex items-center justify-center transition-colors group-hover:border-echoRed group-has-[:checked]:border-echoRed">
+                                        <div
+                                            class="w-2.5 h-2.5 bg-echoRed rounded-full opacity-0 transition-opacity group-has-[:checked]:opacity-100">
+                                        </div>
+                                    </div>
+                                    <span class="ml-3 text-sm text-gray-300 group-has-[:checked]:text-white">12
+                                        Months</span>
+                                </label>
+
+                                <label
+                                    class="relative flex items-center p-4 bg-edge rounded-lg border border-transparent cursor-pointer hover:border-echoRed transition-all group has-[:checked]:border-echoRed has-[:checked]:bg-echoRed/5">
+                                    <input type="radio" name="plan" value="long_term" class="sr-only">
+                                    <div
+                                        class="w-5 h-5 border-2 border-gray-600 rounded-full flex items-center justify-center transition-colors group-hover:border-echoRed group-has-[:checked]:border-echoRed">
+                                        <div
+                                            class="w-2.5 h-2.5 bg-echoRed rounded-full opacity-0 transition-opacity group-has-[:checked]:opacity-100">
+                                        </div>
+                                    </div>
+                                    <span class="ml-3 text-sm text-gray-300 group-has-[:checked]:text-white">36/48/60
+                                        Months</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Legal Block -->
+                        <p class="text-xs text-gray-500 leading-relaxed text-center">
+                            By proceeding, you agree to be redirected to the secure Fairstone financing portal. Your
+                            information will be processed securely.
+                        </p>
+
+                        <!-- Submit Button -->
+                        <button type="submit"
+                            class="w-full bg-echoRed hover:bg-red-700 text-white font-bold py-5 rounded-lg uppercase tracking-widest text-sm transition-all active:scale-[0.98] shadow-lg shadow-echoRed/20">
+                            Proceed to Application
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: HOW IT WORKS (Value Props) -->
+        <section class="bg-carbon py-24 px-6 border-y border-edge">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="font-heading font-bold text-3xl md:text-4xl text-white mb-4 italic">A Simple Path to
+                        Premium Performance.</h2>
+                    <div class="w-20 h-1 bg-echoRed mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <!-- Step 1 -->
+                    <div class="group text-center">
+                        <div
+                            class="inline-flex items-center justify-center w-16 h-16 bg-edge rounded-full mb-8 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16m16 0 1 5m-17-5-1 5h18" />
+                            </svg>
+                        </div>
+                        <h4 class="text-white font-heading font-bold text-xl mb-4">Apply Online</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed max-w-xs mx-auto">
+                            Quick and secure application process from the comfort of your home.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="group text-center">
+                        <div
+                            class="inline-flex items-center justify-center w-16 h-16 bg-edge rounded-full mb-8 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-white font-heading font-bold text-xl mb-4">Instant Decision</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed max-w-xs mx-auto">
+                            Get approved in minutes with real-time credit checks.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="group text-center">
+                        <div
+                            class="inline-flex items-center justify-center w-16 h-16 bg-edge rounded-full mb-8 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                                <line x1="3" x2="21" y1="6" y2="6" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg>
+                        </div>
+                        <h4 class="text-white font-heading font-bold text-xl mb-4">Shop Immediately</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed max-w-xs mx-auto">
+                            Use your credit instantly in our showroom for any project.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+
+            <!-- COLUMN 1: BRAND IDENTITY -->
+            <div class="space-y-6">
+                <a href="/index.html" class="block">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
+                </a>
+                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: DEPARTMENTS -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                <ul class="space-y-3">
+                    <li><a href="/car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                            Starters</a></li>
+                    <li><a href="/marine-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                            Powersports</a></li>
+                    <li><a href="/home-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                            Hi-Fi</a></li>
+                    <li><a href="/tv-video.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
+                    <li><a href="/brands.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: SERVICES -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="/services-residential.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                            Integration</a></li>
+                    <li><a href="/services-office.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                            Boardroom</a></li>
+                    <li><a href="/services-retail.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                            Hospitality</a></li>
+                    <li><a href="/services-car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
+                            Fabrication</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4: CLIENT CARE -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-3">
+                    <li><a href="/financing.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                            Application</a></li>
+                    <li><a href="/protection-plan.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                            Protection</a></li>
+                    <li><a href="/return-policy.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
+                    </li>
+                    <li><a href="/privacy-statement.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                            Statement</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 5: VISIT US -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                <ul class="space-y-3 mb-6">
+                    <li><a href="/about.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
+                    </li>
+                    <li><a href="/contact.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
+                    </li>
+                </ul>
+                <div class="h-px bg-white/10 w-full mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">11101 – 100 St</p>
+                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
+                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                            Directions</a>
+                    </div>
+                    <a href="tel:7805381333"
+                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                        538-1333</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bg-black border-t border-edge py-8">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</html>

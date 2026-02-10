@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -30,14 +33,19 @@
         }
     </script>
     <style>
-        body { background-color: #000000; color: #CCCCCC; }
+        body {
+            background-color: #000000;
+            color: #CCCCCC;
+        }
+
         .grid-bg {
             background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             background-size: 40px 40px;
         }
     </style>
 </head>
+
 <body class="font-body antialiased selection:bg-echoRed selection:text-white pb-20">
 
     <!-- HEADER SECTION -->
@@ -46,11 +54,13 @@
         <div class="max-w-7xl mx-auto px-6 py-16 relative z-10">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
                 <div>
-                    <div class="text-echoRed font-heading font-bold tracking-[0.2em] text-xs uppercase mb-2">Visual Identity System 3.1</div>
+                    <div class="text-echoRed font-heading font-bold tracking-[0.2em] text-xs uppercase mb-2">Visual
+                        Identity System 3.1</div>
                     <div class="py-2">
                         <img src="Echo-Avu-White.png" alt="Echo AVU" class="h-16 md:h-20 w-auto object-contain">
                     </div>
-                    <p class="mt-4 text-xl text-gray-400 max-w-2xl">The bridge between high-volume retail and bespoke luxury integration. Dark mode default. Precision engineered.</p>
+                    <p class="mt-4 text-xl text-gray-400 max-w-2xl">The bridge between high-volume retail and bespoke
+                        luxury integration. Dark mode default. Precision engineered.</p>
                 </div>
                 <div class="text-right hidden md:block">
                     <div class="text-sm text-gray-500 mb-1">Last Updated</div>
@@ -73,7 +83,9 @@
             <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
                 <!-- Color 1: The Void -->
                 <div class="group">
-                    <div class="h-32 rounded-lg bg-void border border-edge shadow-lg relative overflow-hidden group-hover:border-gray-700 transition-colors"></div>
+                    <div
+                        class="h-32 rounded-lg bg-void border border-edge shadow-lg relative overflow-hidden group-hover:border-gray-700 transition-colors">
+                    </div>
                     <div class="mt-3">
                         <p class="text-white font-bold font-heading">The Void</p>
                         <p class="text-xs font-mono text-gray-500 uppercase">#000000</p>
@@ -83,7 +95,9 @@
 
                 <!-- Color 2: Carbon Surface -->
                 <div class="group">
-                    <div class="h-32 rounded-lg bg-carbon border border-edge shadow-lg relative overflow-hidden group-hover:border-gray-700 transition-colors"></div>
+                    <div
+                        class="h-32 rounded-lg bg-carbon border border-edge shadow-lg relative overflow-hidden group-hover:border-gray-700 transition-colors">
+                    </div>
                     <div class="mt-3">
                         <p class="text-white font-bold font-heading">Carbon</p>
                         <p class="text-xs font-mono text-gray-500 uppercase">#0A0A0A</p>
@@ -93,7 +107,8 @@
 
                 <!-- Color 3: Signal White -->
                 <div class="group">
-                    <div class="h-32 rounded-lg bg-white border border-gray-200 shadow-lg relative overflow-hidden"></div>
+                    <div class="h-32 rounded-lg bg-white border border-gray-200 shadow-lg relative overflow-hidden">
+                    </div>
                     <div class="mt-3">
                         <p class="text-white font-bold font-heading">Signal White</p>
                         <p class="text-xs font-mono text-gray-500 uppercase">#FFFFFF</p>
@@ -103,21 +118,25 @@
 
                 <!-- Color 4: Echo Red -->
                 <div class="group">
-                    <div class="h-32 rounded-lg bg-echoRed border border-echoRed shadow-[0_0_20px_rgba(214,0,0,0.3)] relative overflow-hidden"></div>
+                    <div
+                        class="h-32 rounded-lg bg-echoRed border border-echoRed shadow-[0_0_20px_rgba(214,0,0,0.3)] relative overflow-hidden">
+                    </div>
                     <div class="mt-3">
                         <p class="text-echoRed font-bold font-heading">Echo Red</p>
                         <p class="text-xs font-mono text-gray-500 uppercase">#D60000</p>
-                        <p class="text-xs text-gray-600 mt-1">Retail / Action / Sale</p>
+                        <p class="text-xs text-gray-600 mt-1">Primary Brand Accent</p>
                     </div>
                 </div>
 
                 <!-- Color 5: Integration Blue -->
                 <div class="group">
-                    <div class="h-32 rounded-lg bg-echoBlue border border-echoBlue shadow-[0_0_20px_rgba(37,99,235,0.3)] relative overflow-hidden"></div>
+                    <div
+                        class="h-32 rounded-lg bg-echoBlue border border-echoBlue shadow-[0_0_20px_rgba(37,99,235,0.3)] relative overflow-hidden">
+                    </div>
                     <div class="mt-3">
                         <p class="text-echoBlue font-bold font-heading">Tech Blue</p>
                         <p class="text-xs font-mono text-gray-500 uppercase">#2563EB</p>
-                        <p class="text-xs text-gray-600 mt-1">Smart Home / Automation</p>
+                        <p class="text-xs text-gray-600 mt-1">Secondary / Water Elements</p>
                     </div>
                 </div>
             </div>
@@ -134,13 +153,15 @@
             <div class="grid md:grid-cols-2 gap-12 items-start">
                 <div class="space-y-6">
                     <div>
-                        <span class="text-xs text-echoBlue font-mono mb-2 block">DISPLAY / HEADINGS</span>
-                        <h1 class="text-5xl font-heading font-extrabold text-white leading-tight">Invisible Tech.<br>Visible Luxury.</h1>
+                        <span class="text-xs text-echoRed font-mono mb-2 block">DISPLAY / HEADINGS</span>
+                        <h1 class="text-5xl font-heading font-extrabold text-white leading-tight">Invisible
+                            Tech.<br>Visible Luxury.</h1>
                     </div>
                     <div>
-                        <span class="text-xs text-echoBlue font-mono mb-2 block">BODY COPY</span>
+                        <span class="text-xs text-echoRed font-mono mb-2 block">BODY COPY</span>
                         <p class="text-textBody text-lg leading-relaxed">
-                            We do not sell electronics; we curate environments. The modern home is a symphony of hidden systems working in perfect concert. From high-fidelity audio to seamless automation.
+                            We do not sell electronics; we curate environments. The modern home is a symphony of hidden
+                            systems working in perfect concert. From high-fidelity audio to seamless automation.
                         </p>
                     </div>
                 </div>
@@ -178,35 +199,47 @@
             </div>
 
             <div class="grid md:grid-cols-3 gap-6">
-                
+
                 <!-- DO: Dark Mode -->
                 <div class="flex flex-col">
-                    <div class="bg-black border border-green-900/50 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
-                        <div class="absolute top-4 left-4 bg-green-500 text-black text-[10px] font-bold px-2 py-1 rounded uppercase">Correct</div>
-                        <img src="Echo-Avu-White.png" alt="Echo White Logo" class="max-w-[180px] h-auto opacity-90 hover:opacity-100 transition-opacity">
+                    <div
+                        class="bg-black border border-green-900/50 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
+                        <div
+                            class="absolute top-4 left-4 bg-green-500 text-black text-[10px] font-bold px-2 py-1 rounded uppercase">
+                            Correct</div>
+                        <img src="Echo-Avu-White.png" alt="Echo White Logo"
+                            class="max-w-[180px] h-auto opacity-90 hover:opacity-100 transition-opacity">
                     </div>
                     <div class="bg-carbon p-4 rounded-b-lg border-x border-b border-edge">
                         <p class="text-white font-bold text-sm">Dark Mode (Primary)</p>
-                        <p class="text-xs text-gray-500 mt-1">Use <code class="text-green-400">Echo-Avu-White.png</code> on black.</p>
+                        <p class="text-xs text-gray-500 mt-1">Use <code class="text-green-400">Echo-Avu-White.png</code>
+                            on black.</p>
                     </div>
                 </div>
 
                 <!-- DO: Light Mode -->
                 <div class="flex flex-col">
-                    <div class="bg-white border border-gray-200 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
-                        <div class="absolute top-4 left-4 bg-green-500 text-black text-[10px] font-bold px-2 py-1 rounded uppercase">Correct</div>
+                    <div
+                        class="bg-white border border-gray-200 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
+                        <div
+                            class="absolute top-4 left-4 bg-green-500 text-black text-[10px] font-bold px-2 py-1 rounded uppercase">
+                            Correct</div>
                         <img src="Echo Avu-black.png" alt="Echo Black Logo" class="max-w-[180px] h-auto">
                     </div>
                     <div class="bg-carbon p-4 rounded-b-lg border-x border-b border-edge">
                         <p class="text-white font-bold text-sm">Light Mode (Docs)</p>
-                        <p class="text-xs text-gray-500 mt-1">Use <code class="text-green-400">Echo Avu-black.png</code> on white.</p>
+                        <p class="text-xs text-gray-500 mt-1">Use <code class="text-green-400">Echo Avu-black.png</code>
+                            on white.</p>
                     </div>
                 </div>
 
                 <!-- DON'T: Colorization -->
                 <div class="flex flex-col">
-                    <div class="bg-black border border-red-900/50 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
-                        <div class="absolute top-4 left-4 bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Don't</div>
+                    <div
+                        class="bg-black border border-red-900/50 p-10 flex items-center justify-center rounded-t-lg h-48 relative">
+                        <div
+                            class="absolute top-4 left-4 bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded uppercase">
+                            Don't</div>
                         <h2 class="text-2xl font-black text-echoRed tracking-tighter">ECHO AVU</h2>
                     </div>
                     <div class="bg-carbon p-4 rounded-b-lg border-x border-b border-edge">
@@ -227,20 +260,25 @@
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-                
+
                 <!-- Retail CTAs -->
                 <div class="bg-carbon p-8 rounded-xl border border-edge relative overflow-hidden group">
                     <div class="absolute top-0 right-0 p-4 opacity-10">
-                        <svg class="w-24 h-24 text-echoRed" fill="currentColor" viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                        <svg class="w-24 h-24 text-echoRed" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+                        </svg>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white mb-2">Retail Actions</h3>
                     <p class="text-sm text-gray-400 mb-6">High urgency, transactional, purchase-driven.</p>
-                    
+
                     <div class="space-y-4">
-                        <button class="w-full bg-echoRed hover:bg-red-700 text-white font-bold py-3 px-6 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        <button
+                            class="w-full bg-echoRed hover:bg-red-700 text-white font-bold py-3 px-6 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
                             Buy Now
                         </button>
-                        <button class="w-full bg-transparent border border-echoRed text-echoRed hover:bg-echoRed hover:text-white font-bold py-3 px-6 rounded transition-all uppercase tracking-wide text-sm">
+                        <button
+                            class="w-full bg-transparent border border-echoRed text-echoRed hover:bg-echoRed hover:text-white font-bold py-3 px-6 rounded transition-all uppercase tracking-wide text-sm">
                             View Monthly Flyer
                         </button>
                     </div>
@@ -249,16 +287,21 @@
                 <!-- Luxury CTAs -->
                 <div class="bg-carbon p-8 rounded-xl border border-edge relative overflow-hidden group">
                     <div class="absolute top-0 right-0 p-4 opacity-10">
-                        <svg class="w-24 h-24 text-echoBlue" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm5 15h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V18z"/><path d="M7 10.19V18h2v-6h6v6h2v-7.81l-5-4.5z" opacity=".3"/></svg>
+                        <svg class="w-24 h-24 text-echoRed" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm5 15h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V18z" />
+                            <path d="M7 10.19V18h2v-6h6v6h2v-7.81l-5-4.5z" opacity=".3" />
+                        </svg>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white mb-2">Luxury Integration</h3>
                     <p class="text-sm text-gray-400 mb-6">Consultative, low friction, relationship-driven.</p>
-                    
+
                     <div class="space-y-4">
-                        <button class="w-full bg-white hover:bg-gray-200 text-black font-bold py-3 px-6 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        <button
+                            class="w-full bg-white hover:bg-gray-200 text-black font-bold py-3 px-6 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
                             Book Consultation
                         </button>
-                        <button class="w-full bg-transparent border border-white text-white hover:bg-white hover:text-black font-bold py-3 px-6 rounded transition-all uppercase tracking-wide text-sm">
+                        <button
+                            class="w-full bg-transparent border border-white text-white hover:bg-white hover:text-black font-bold py-3 px-6 rounded transition-all uppercase tracking-wide text-sm">
                             Explore Portfolio
                         </button>
                     </div>
@@ -269,63 +312,105 @@
 
         <!-- SECTION 05: SERVICE PILLARS (EXPANDED) -->
         <section>
-             <div class="flex items-center gap-4 mb-8">
+            <div class="flex items-center gap-4 mb-8">
                 <span class="text-echoRed font-mono text-sm">05</span>
                 <h2 class="text-2xl font-heading font-bold text-white">Service Pillars (Navigation)</h2>
                 <div class="h-px bg-edge flex-grow"></div>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
+
                 <!-- Pillar 1: 12 Volt -->
-                <div class="bg-carbon p-8 rounded-xl border border-edge hover:border-echoRed transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
+                <div
+                    class="bg-carbon p-8 rounded-xl border border-edge hover:border-echoRed transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
                     <div class="mb-6 text-echoRed">
-                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
                     </div>
-                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-echoRed transition-colors">Mobile Solutions</h4>
-                    <p class="text-sm text-gray-400 mb-6 flex-grow">Remote start, marine audio, and custom 12-volt fabrication for any vehicle.</p>
+                    <h4
+                        class="text-white font-heading font-bold text-lg mb-2 group-hover:text-echoRed transition-colors">
+                        Mobile Solutions</h4>
+                    <p class="text-sm text-gray-400 mb-6 flex-grow">Remote start, marine audio, and custom 12-volt
+                        fabrication for any vehicle.</p>
                     <div class="flex items-center text-echoRed text-xs font-bold uppercase tracking-wider">
                         <span>Explore 12V</span>
-                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </div>
                 </div>
 
                 <!-- Pillar 2: Smart Home -->
-                <div class="bg-carbon p-8 rounded-xl border border-edge hover:border-echoBlue transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
-                    <div class="mb-6 text-echoBlue">
-                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                <div
+                    class="bg-carbon p-8 rounded-xl border border-edge hover:border-echoRed transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
+                    <div class="mb-6 text-echoRed">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
                     </div>
-                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-echoBlue transition-colors">Smart Living</h4>
-                    <p class="text-sm text-gray-400 mb-6 flex-grow">Complete home automation, lighting control, and robust networking infrastructure.</p>
-                    <div class="flex items-center text-echoBlue text-xs font-bold uppercase tracking-wider">
+                    <h4
+                        class="text-white font-heading font-bold text-lg mb-2 group-hover:text-echoRed transition-colors">
+                        Smart Living</h4>
+                    <p class="text-sm text-gray-400 mb-6 flex-grow">Complete home automation, lighting control, and
+                        robust networking infrastructure.</p>
+                    <div class="flex items-center text-echoRed text-xs font-bold uppercase tracking-wider">
                         <span>Automate</span>
-                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </div>
                 </div>
 
                 <!-- Pillar 3: Hi-Fi -->
-                <div class="bg-carbon p-8 rounded-xl border border-edge hover:border-white transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
+                <div
+                    class="bg-carbon p-8 rounded-xl border border-edge hover:border-white transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
                     <div class="mb-6 text-white">
-                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                        </svg>
                     </div>
-                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-white transition-colors">High Fidelity</h4>
-                    <p class="text-sm text-gray-400 mb-6 flex-grow">Premium 2-channel listening experiences for the discerning audiophile.</p>
+                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-white transition-colors">
+                        High Fidelity</h4>
+                    <p class="text-sm text-gray-400 mb-6 flex-grow">Premium 2-channel listening experiences for the
+                        discerning audiophile.</p>
                     <div class="flex items-center text-white text-xs font-bold uppercase tracking-wider">
                         <span>Listen</span>
-                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </div>
                 </div>
 
                 <!-- Pillar 4: Cinema -->
-                <div class="bg-carbon p-8 rounded-xl border border-edge hover:border-white transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
+                <div
+                    class="bg-carbon p-8 rounded-xl border border-edge hover:border-white transition-all duration-300 group flex flex-col h-full hover:-translate-y-1">
                     <div class="mb-6 text-white">
-                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/></svg>
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z" />
+                        </svg>
                     </div>
-                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-white transition-colors">Private Cinema</h4>
-                    <p class="text-sm text-gray-400 mb-6 flex-grow">Dedicated theater rooms, acoustic treatment, and 4K laser projection.</p>
+                    <h4 class="text-white font-heading font-bold text-lg mb-2 group-hover:text-white transition-colors">
+                        Private Cinema</h4>
+                    <p class="text-sm text-gray-400 mb-6 flex-grow">Dedicated theater rooms, acoustic treatment, and 4K
+                        laser projection.</p>
                     <div class="flex items-center text-white text-xs font-bold uppercase tracking-wider">
                         <span>Experience</span>
-                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </div>
                 </div>
 
@@ -341,22 +426,29 @@
             </div>
 
             <div class="grid md:grid-cols-2 gap-12">
-                
+
                 <!-- EXAMPLE PRODUCT CARD -->
                 <div>
                     <h3 class="text-sm text-gray-500 font-mono mb-4 uppercase">Product Card Component</h3>
                     <div class="bg-carbon border border-edge rounded-lg overflow-hidden group max-w-sm">
                         <!-- Image Area with White Background Buffer -->
                         <div class="bg-white h-64 flex items-center justify-center relative p-6">
-                             <!-- Sale Badge -->
-                            <div class="absolute top-4 left-4 bg-echoRed text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">SAVE $100</div>
-                             <!-- Product Image Placeholder -->
+                            <!-- Sale Badge -->
+                            <div
+                                class="absolute top-4 left-4 bg-echoRed text-white text-xs font-bold px-2 py-1 rounded shadow-sm z-10">
+                                SAVE $100</div>
+                            <!-- Product Image Placeholder -->
                             <div class="w-full h-full flex items-center justify-center">
-                                 <svg class="w-32 h-32 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                 <span class="absolute text-xs text-gray-400 bottom-2">Product Image Area (White BG Safe)</span>
+                                <svg class="w-32 h-32 text-gray-800" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                                        d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                                <span class="absolute text-xs text-gray-400 bottom-2">Product Image Area (White BG
+                                    Safe)</span>
                             </div>
                         </div>
-                        
+
                         <!-- Content -->
                         <div class="p-6">
                             <h4 class="text-white font-heading font-bold text-xl mb-1">Sonos Arc Ultra</h4>
@@ -364,7 +456,7 @@
                                 <span class="text-2xl text-white font-bold">$1,099.00</span>
                                 <span class="text-sm text-gray-500 line-through">$1,199.00</span>
                             </div>
-                            
+
                             <!-- Stock Status -->
                             <div class="flex items-center gap-2 mb-6 text-sm">
                                 <span class="w-2 h-2 rounded-full bg-green-500"></span>
@@ -373,10 +465,12 @@
 
                             <!-- Buttons -->
                             <div class="grid grid-cols-2 gap-3">
-                                <button class="bg-echoRed text-white font-bold py-3 px-4 rounded text-sm uppercase tracking-wide hover:bg-red-700 transition-colors">
+                                <button
+                                    class="bg-echoRed text-white font-bold py-3 px-4 rounded text-sm uppercase tracking-wide hover:bg-red-700 transition-colors">
                                     Add to Cart
                                 </button>
-                                <button class="bg-transparent border border-edge text-white font-bold py-3 px-4 rounded text-sm uppercase tracking-wide hover:bg-white hover:text-black transition-colors">
+                                <button
+                                    class="bg-transparent border border-edge text-white font-bold py-3 px-4 rounded text-sm uppercase tracking-wide hover:bg-white hover:text-black transition-colors">
                                     Reserve
                                 </button>
                             </div>
@@ -389,22 +483,26 @@
                     <h3 class="text-sm text-gray-500 font-mono mb-4 uppercase">Social Proof Component</h3>
                     <div class="bg-carbon border border-edge rounded-lg p-8 relative max-w-md h-full">
                         <!-- Quote Icon -->
-                        <div class="text-echoBlue text-4xl font-serif absolute top-6 left-6 opacity-50">"</div>
-                        
+                        <div class="text-echoRed text-4xl font-serif absolute top-6 left-6 opacity-50">"</div>
+
                         <!-- Stars -->
                         <div class="flex gap-1 text-white mb-4 pl-6">
                             <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
                         </div>
 
                         <p class="text-gray-300 text-lg italic mb-6 pl-6 relative z-10">
-                            "The team at Echo transformed our basement into a cinema that rivals the Cineplex. The installation was clean, professional, and the sound is absolutely incredible."
+                            "The team at Echo transformed our basement into a cinema that rivals the Cineplex. The
+                            installation was clean, professional, and the sound is absolutely incredible."
                         </p>
 
                         <div class="flex items-center gap-4 pl-6 border-t border-edge pt-4 absolute bottom-8 w-[85%]">
-                            <div class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center font-bold text-white">JS</div>
+                            <div
+                                class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center font-bold text-white">
+                                JS</div>
                             <div>
                                 <div class="text-white font-bold text-sm">James S.</div>
-                                <div class="text-echoBlue text-xs font-bold uppercase tracking-wider">Verified Purchase</div>
+                                <div class="text-echoRed text-xs font-bold uppercase tracking-wider">Verified Purchase
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -424,46 +522,58 @@
             <div class="grid md:grid-cols-2 gap-12">
                 <div class="bg-carbon p-8 rounded-xl border border-edge">
                     <h3 class="font-heading font-bold text-white text-lg mb-6">Consultation Request</h3>
-                    
+
                     <form class="space-y-4">
                         <!-- Text Input -->
                         <div>
                             <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Full Name</label>
-                            <input type="text" placeholder="John Doe" class="w-full bg-void border border-edge rounded p-3 text-white focus:border-echoBlue focus:outline-none focus:ring-1 focus:ring-echoBlue transition-colors placeholder-gray-700">
+                            <input type="text" placeholder="John Doe"
+                                class="w-full bg-void border border-edge rounded p-3 text-white focus:border-echoRed focus:outline-none focus:ring-1 focus:ring-echoRed transition-colors placeholder-gray-700">
                         </div>
 
                         <!-- Select Input -->
                         <div>
-                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Service Interest</label>
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Service
+                                Interest</label>
                             <div class="relative">
-                                <select class="w-full bg-void border border-edge rounded p-3 text-white appearance-none focus:border-echoBlue focus:outline-none">
+                                <select
+                                    class="w-full bg-void border border-edge rounded p-3 text-white appearance-none focus:border-echoRed focus:outline-none">
                                     <option>Home Automation</option>
                                     <option>Private Cinema</option>
                                     <option>Marine/Car Audio</option>
                                     <option>Commercial Audio</option>
                                 </select>
-                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-400">
-                                    <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+                                <div
+                                    class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-400">
+                                    <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 20 20">
+                                        <path
+                                            d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z" />
+                                    </svg>
                                 </div>
                             </div>
                         </div>
 
                         <!-- Checkbox Group -->
-                         <div>
-                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-3">Project Timeline</label>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-3">Project
+                                Timeline</label>
                             <div class="flex gap-4">
                                 <label class="flex items-center space-x-2 cursor-pointer">
-                                    <input type="radio" name="timeline" class="accent-echoBlue w-4 h-4 bg-void border-edge">
+                                    <input type="radio" name="timeline"
+                                        class="accent-echoBlue w-4 h-4 bg-void border-edge">
                                     <span class="text-sm text-gray-300">ASAP</span>
                                 </label>
                                 <label class="flex items-center space-x-2 cursor-pointer">
-                                    <input type="radio" name="timeline" class="accent-echoBlue w-4 h-4 bg-void border-edge">
+                                    <input type="radio" name="timeline"
+                                        class="accent-echoBlue w-4 h-4 bg-void border-edge">
                                     <span class="text-sm text-gray-300">1-3 Months</span>
                                 </label>
                             </div>
                         </div>
 
-                        <button type="button" class="w-full bg-echoBlue hover:bg-blue-600 text-white font-bold py-3 rounded mt-2 uppercase tracking-wide text-sm transition-colors">
+                        <button type="button"
+                            class="w-full bg-echoRed hover:bg-blue-600 text-white font-bold py-3 rounded mt-2 uppercase tracking-wide text-sm transition-colors">
                             Submit Request
                         </button>
                     </form>
@@ -472,7 +582,10 @@
                 <div class="flex flex-col justify-center">
                     <p class="text-gray-400 mb-4">
                         <strong class="text-white">Why custom form styles?</strong><br>
-                        Default browser inputs are bright white. Placing standard inputs on a dark site creates harsh contrast that ruins the "cinema" feel. These inputs use the <code class="text-echoBlue">Void (#000000)</code> background with <code class="text-echoBlue">Edge (#1F1F1F)</code> borders to blend seamlessly.
+                        Default browser inputs are bright white. Placing standard inputs on a dark site creates harsh
+                        contrast that ruins the "cinema" feel. These inputs use the <code
+                            class="text-echoRed">Void (#000000)</code> background with <code
+                            class="text-echoRed">Edge (#1F1F1F)</code> borders to blend seamlessly.
                     </p>
                 </div>
             </div>
@@ -489,25 +602,31 @@
             <div class="bg-carbon border border-edge rounded-xl p-8">
                 <div class="text-center mb-8">
                     <h3 class="font-heading font-bold text-white mb-2">Monochrome Authority</h3>
-                    <p class="text-sm text-gray-500">Partner logos must be desaturated to 0% saturation and set to 50% opacity. Full color is revealed only on hover.</p>
+                    <p class="text-sm text-gray-500">Partner logos must be desaturated to 0% saturation and set to 50%
+                        opacity. Full color is revealed only on hover.</p>
                 </div>
 
                 <!-- Logo Grid -->
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center">
                     <!-- Fake Logo 1 -->
-                    <div class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+                    <div
+                        class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
                         <div class="text-2xl font-black text-white italic tracking-tighter">SONY</div>
                     </div>
                     <!-- Fake Logo 2 -->
-                    <div class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+                    <div
+                        class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
                         <div class="text-2xl font-bold text-white tracking-widest">SAMSUNG</div>
                     </div>
                     <!-- Fake Logo 3 -->
-                    <div class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
-                        <div class="text-2xl font-serif font-bold text-white">Control<span class="text-echoBlue">4</span></div>
+                    <div
+                        class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+                        <div class="text-2xl font-serif font-bold text-white">Control<span class="text-echoRed">4</span>
+                        </div>
                     </div>
                     <!-- Fake Logo 4 -->
-                    <div class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+                    <div
+                        class="opacity-50 hover:opacity-100 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
                         <div class="text-2xl font-mono font-bold text-white">KANTO</div>
                     </div>
                 </div>
@@ -521,4 +640,7 @@
     </footer>
 
 </body>
+
 </html>
+
+

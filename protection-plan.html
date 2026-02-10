@@ -1,0 +1,700 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guaranteed Protection Plan | Echo Audio Video Unlimited</title>
+    <link rel="icon" type="image/png" href="/Echo-Avu-Red.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#000000',
+                        carbon: '#0A0A0A',
+                        edge: '#1F1F1F',
+                        echoRed: '#D60000',
+                        echoBlue: '#2563EB',
+                        textMain: '#FFFFFF',
+                        textBody: '#CCCCCC',
+                    },
+                    fontFamily: {
+                        heading: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+        }
+
+        details>summary {
+            list-style: none;
+            cursor: pointer;
+        }
+
+        details>summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details[open] summary~* {
+            animation: sweep .3s ease-in-out;
+        }
+
+        @keyframes sweep {
+            0% {
+                opacity: 0;
+                transform: translateY(-10px)
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+    </style>
+</head>
+
+<body class="font-body antialiased selection:bg-echoRed selection:text-white"
+    style="background-color: #000000; color: #ffffff;">
+
+
+    <!-- NAVBAR -->
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="/index.html" class="block group">
+                <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                    class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="/car-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
+                    Audio</a>
+                <a href="/marine-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
+                    Audio</a>
+                <a href="/tv-video.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
+                    Video</a>
+                <a href="/home-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
+                    Audio</a>
+
+                <a href="/brands.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
+
+                <!-- Services Dropdown -->
+                <div class="relative group">
+                    <a href="/services.html"
+                        class="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300 focus:outline-none">
+                        Services
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <div
+                        class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                        <div class="py-2">
+                            <a href="/services-residential.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
+                            <a href="/services-office.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Office
+                                / Boardroom</a>
+                            <a href="/services-retail.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
+                                / Restaurants</a>
+                            <a href="/services-car-audio.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
+                                Audio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="md:hidden text-white p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="min-h-[80vh] relative flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 opacity-30"
+            style="background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 50px 50px;">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black"></div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <div class="mb-8 inline-block relative group">
+                <div
+                    class="absolute inset-0 bg-echoRed blur-3xl opacity-20 group-hover:opacity-40 transition-opacity duration-700">
+                </div>
+                <svg class="w-32 h-32 text-echoRed mx-auto relative z-10" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                    </path>
+                </svg>
+            </div>
+
+            <h1 class="font-heading font-extrabold text-5xl md:text-7xl tracking-tight mb-6 text-white">
+                5 YRS <span class="text-echoRed">GUARANTEED</span> RELIABILITY
+            </h1>
+
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                Protect your investment. We ensure your luxury technology performs with absolute reliability for years
+                to come.
+            </p>
+
+            <a href="https://avutools.avu.ca/gpp_claim_rebates/cfe/en/add_claim_public" target="_blank"
+                class="inline-block bg-echoRed text-white px-8 py-4 rounded-sm font-bold tracking-widest uppercase hover:bg-red-700 transition-all duration-300 transform hover:-translate-y-1 shadow-lg">
+                File a Claim
+            </a>
+
+            <p class="mt-6 text-xs text-gray-600 uppercase tracking-widest">
+                Administered by Glaswegian Enterprises Inc.
+            </p>
+        </div>
+    </section>
+
+    <!-- KEY BENEFITS GRID -->
+    <section class="py-24 border-t border-white/10" style="background-color: #0A0A0A;">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="bg-black/50 border border-white/5 p-8 hover:border-echoRed/30 transition-colors group">
+                    <div
+                        class="w-12 h-12 bg-echoRed/10 rounded-full flex items-center justify-center mb-6 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg mb-3 text-white">Comprehensive Coverage</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Full 5 years of coverage from date of purchase.
+                        Protected against unexpected failures.</p>
+                </div>
+
+                <div class="bg-black/50 border border-white/5 p-8 hover:border-echoRed/30 transition-colors group">
+                    <div
+                        class="w-12 h-12 bg-echoRed/10 rounded-full flex items-center justify-center mb-6 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg mb-3 text-white">100% Parts & Labour</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">No hidden fees. We handle the entire process from
+                        diagnosis to repair.</p>
+                </div>
+
+                <div class="bg-black/50 border border-white/5 p-8 hover:border-echoRed/30 transition-colors group">
+                    <div
+                        class="w-12 h-12 bg-echoRed/10 rounded-full flex items-center justify-center mb-6 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg mb-3 text-white">Fully Transferable</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Adds value to your equipment if you decide to
+                        upgrade. Coverage transfers to the new owner.</p>
+                </div>
+
+                <div class="bg-black/50 border border-white/5 p-8 hover:border-echoRed/30 transition-colors group">
+                    <div
+                        class="w-12 h-12 bg-echoRed/10 rounded-full flex items-center justify-center mb-6 text-echoRed group-hover:bg-echoRed group-hover:text-white transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg mb-3 text-white">Repair Credit</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">If we can't repair it, we'll credit the purchase
+                        price toward a new replacement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-24 bg-void border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="font-heading font-bold text-3xl text-white mb-12 text-center">Frequently Asked Questions</h2>
+
+            <div class="space-y-4">
+                <!-- Q1 -->
+                <details class="group bg-edge rounded-lg border border-white/5 open:border-white/10 transition-all">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 list-none font-bold text-white hover:text-echoRed transition-colors">
+                        <span>When does my coverage start?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                width="24">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                        Coverage begins immediately upon purchase for 5 years. For the first year, it complements the
+                        manufacturer's warranty.
+                    </p>
+                </details>
+
+                <!-- Q2 -->
+                <details class="group bg-edge rounded-lg border border-white/5 open:border-white/10 transition-all">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 list-none font-bold text-white hover:text-echoRed transition-colors">
+                        <span>Is the plan transferrable?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                width="24">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                        Yes. If you sell your equipment, the remaining coverage transfers to the new owner, adding
+                        resale value.
+                    </p>
+                </details>
+
+                <!-- Q3 -->
+                <details class="group bg-edge rounded-lg border border-white/5 open:border-white/10 transition-all">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 list-none font-bold text-white hover:text-echoRed transition-colors">
+                        <span>What if my product can't be fixed?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                width="24">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                        If a repair isn't possible or cost-effective, we will provide a credit for the original purchase
+                        price toward a replacement.
+                    </p>
+                </details>
+
+                <!-- Q4 -->
+                <details class="group bg-edge rounded-lg border border-white/5 open:border-white/10 transition-all">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 list-none font-bold text-white hover:text-echoRed transition-colors">
+                        <span>Are commercial applications covered?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                width="24">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                        This specific plan involves residential use only. For commercial or industrial integration
+                        coverage, please contact our support team for a bespoke maintenance agreement.
+                    </p>
+                </details>
+
+                <!-- Q5 -->
+                <details class="group bg-edge rounded-lg border border-white/5 open:border-white/10 transition-all">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between p-6 list-none font-bold text-white hover:text-echoRed transition-colors">
+                        <span>How do I file a claim?</span>
+                        <span class="transition group-open:rotate-180">
+                            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"
+                                width="24">
+                                <path d="M6 9l6 6 6-6"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <p class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                        Simply click the "File a Claim" button at the top of this page to visit our administrator's
+                        portal, or visit us in-store for assistance.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- TERMS CONSOLE -->
+    <section class="py-24 bg-black border-t border-white/10 font-mono text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-6">
+            <h3 class="uppercase tracking-widest text-echoRed mb-6">// Terms & Conditions Registry</h3>
+            <div
+                class="h-96 overflow-y-auto border border-white/10 p-6 rounded bg-void/50 leading-relaxed custom-scrollbar">
+                <p class="mb-4">1. PLAN COVERAGE. This Plan provides for the repair or replacement of the covered
+                    product to normal operating condition...</p>
+                <p class="mb-4">2. TERM. The term of this Plan commences on the date of purchase...</p>
+                <p class="mb-4">3. LIMIT OF LIABILITY. The limit of liability under this Plan is the purchase price of
+                    the covered product...</p>
+                <p class="mb-4">4. WHAT IS NOT COVERED. content loss, data recovery, cosmetic damage, unauthorized
+                    repairs, abuse, neglect...</p>
+                <p class="mb-4">5. TRANSFERABILITY. This Plan is transferable to a subsequent owner...</p>
+                <p class="mb-4">6. CANCELLATION. You may cancel this Plan at any time...</p>
+                <p class="mb-4">7. ENTIRE AGREEMENT. This Plan sets forth the entire agreement between the parties...
+                </p>
+                <p class="mb-4 opacity-50">... [Full terms truncated for display] ...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+
+            <!-- COLUMN 1: BRAND IDENTITY -->
+            <div class="space-y-6">
+                <a href="/index.html" class="block">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
+                </a>
+                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: DEPARTMENTS -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                <ul class="space-y-3">
+                    <li><a href="/car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                            Starters</a></li>
+                    <li><a href="/marine-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                            Powersports</a></li>
+                    <li><a href="/home-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                            Hi-Fi</a></li>
+                    <li><a href="/tv-video.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
+                    <li><a href="/brands.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: SERVICES -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="/services-residential.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                            Integration</a></li>
+                    <li><a href="/services-office.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                            Boardroom</a></li>
+                    <li><a href="/services-retail.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                            Hospitality</a></li>
+                    <li><a href="/services-car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
+                            Fabrication</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4: CLIENT CARE -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-3">
+                    <li><a href="/financing.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                            Application</a></li>
+                    <li><a href="/protection-plan.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                            Protection</a></li>
+                    <li><a href="/return-policy.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
+                    </li>
+                    <li><a href="/privacy-statement.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                            Statement</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 5: VISIT US -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                <ul class="space-y-3 mb-6">
+                    <li><a href="/about.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
+                    </li>
+                    <li><a href="/contact.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
+                    </li>
+                </ul>
+                <div class="h-px bg-white/10 w-full mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">11101 – 100 St</p>
+                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
+                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                            Directions</a>
+                    </div>
+                    <a href="tel:7805381333"
+                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                        538-1333</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bg-black border-t border-edge py-8">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+        depot.</p>
+
+        <p><span class="text-echoRed font-bold">7.</span> This GPP warranty is VOID if the unit has been
+            tampered with, modified, abused, neglected or physically damaged.</p>
+
+        <p><span class="text-echoRed font-bold">8.</span> The GPP repairs must be carried out by an Audio
+            Video Unlimited authorized service center. No reimbursement will be made for repairs carried out
+            by other than such a center.</p>
+
+        <p><span class="text-echoRed font-bold">9.</span> Repairs will be made as rapidly as possible,
+            however, AVU or its authorized service centers will not be held responsible for unavoidable
+            delays in service.</p>
+
+        <p><span class="text-echoRed font-bold">10.</span> The GPP does not cover maintenance, cleaning,
+            adjustments to users controls, or setup.</p>
+
+        <p><span class="text-echoRed font-bold">11.</span> The GPP does not cover remote controls,
+            batteries, projection bulbs, turntables styli, burnt CRT phosphor, speakers with burns or open
+            voice coils or cosmetic parts including cabinets and knobs.</p>
+
+        <p><span class="text-echoRed font-bold">12.</span> GPP covers one bulb replacement for all DLP and
+            LCD projection televisions for the duration of the 5 year term or 3000 hours, whichever comes
+            first.</p>
+
+        <p><span class="text-echoRed font-bold">13.</span> If a manufacturer's warranty is voided for any
+            reason, the GPP is also void.</p>
+
+        <p><span class="text-echoRed font-bold">14.</span> The GPP does not cover loss of use.</p>
+
+        <p><span class="text-echoRed font-bold">15.</span> Food spoilage on refrigerator or freezer claims
+            is limited to a maximum of $150.00 for the life of the GPP. Proof of loss is required.</p>
+
+        <p><span class="text-echoRed font-bold">16.</span> The maximum liability of the GPP shall not exceed
+            the original purchase price of the equipment.</p>
+
+        <p><span class="text-echoRed font-bold">17.</span> If the unit cannot be repaired, a credit note for
+            the amount of the estimated repair (up to $500.00), will be issued to be used against the
+            purchase of a replacement unit. If the unit is deemed unrepairable, the coverage is considered
+            fulfilled and the GPP coverage is fully expended.</p>
+
+        <p><span class="text-echoRed font-bold">18.</span> This GPP does not cover damages incurred in
+            shipping or transport to a service center.</p>
+
+        <p><span class="text-echoRed font-bold">19.</span> Unless "on site" service is specified, it is the
+            owner's responsibility to transport the unit to the service depot.</p>
+
+        <p><span class="text-echoRed font-bold">20.</span> "On site" service is valid only within 30km of an
+            authorized service depot.</p>
+
+        <p><span class="text-echoRed font-bold">21.</span> Commercial or industrial use of the equipment
+            voids this GPP.</p>
+
+        <p><span class="text-echoRed font-bold">22.</span> A 25% deductible will apply to all "no fault
+            found" claims.</p>
+
+        <p><span class="text-echoRed font-bold">23.</span> GPP is not a policy of insurance.</p>
+
+        <p><span class="text-echoRed font-bold">24.</span> AVU will not be held liable for any damage to
+            recording media, nor for any loss of recorded programs or data.</p>
+
+        <p><span class="text-echoRed font-bold">25.</span> GPP does not cover removal or reinstallation of
+            unit except as specified in clause 2.</p>
+
+        <p><span class="text-echoRed font-bold">26.</span> GPP does not cover pixel burnout on LCD, Plasma
+            or DLP screens unless it exceeds the manufacturer's tolerances.</p>
+
+        <p><span class="text-echoRed font-bold">27.</span> GPP does not cover "burn in" images on any
+            television screen.</p>
+
+        <p><span class="text-echoRed font-bold">28.</span> This coverage mirrors the specific manufacturer's
+            warranty terms and conditions. If a specific coverage is excluded in the manufacturer's
+            warranty, it is also excluded in this plan.</p>
+        </div>
+        </div>
+        </div>
+        </section>
+
+        <!-- FOOTER (5-Column) -->
+        <!-- FOOTER -->
+<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+
+            <!-- COLUMN 1: BRAND IDENTITY -->
+            <div class="space-y-6">
+                <a href="/index.html" class="block">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
+                </a>
+                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: DEPARTMENTS -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                <ul class="space-y-3">
+                    <li><a href="/car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                            Starters</a></li>
+                    <li><a href="/marine-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                            Powersports</a></li>
+                    <li><a href="/home-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                            Hi-Fi</a></li>
+                    <li><a href="/tv-video.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
+                    <li><a href="/brands.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: SERVICES -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="/services-residential.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                            Integration</a></li>
+                    <li><a href="/services-office.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                            Boardroom</a></li>
+                    <li><a href="/services-retail.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                            Hospitality</a></li>
+                    <li><a href="/services-car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
+                            Fabrication</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4: CLIENT CARE -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-3">
+                    <li><a href="/financing.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                            Application</a></li>
+                    <li><a href="/protection-plan.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                            Protection</a></li>
+                    <li><a href="/return-policy.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
+                    </li>
+                    <li><a href="/privacy-statement.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                            Statement</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 5: VISIT US -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                <ul class="space-y-3 mb-6">
+                    <li><a href="/about.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
+                    </li>
+                    <li><a href="/contact.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
+                    </li>
+                </ul>
+                <div class="h-px bg-white/10 w-full mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">11101 – 100 St</p>
+                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
+                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                            Directions</a>
+                    </div>
+                    <a href="tel:7805381333"
+                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                        538-1333</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bg-black border-t border-edge py-8">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+        <script type="module" src="/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,804 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Office & Boardroom Integration | Echo AVU</title>
+    <meta name="description"
+        content="Ensure your office space works for everyone with our expert boardrom installations." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#000000',
+                        carbon: '#0A0A0A',
+                        edge: '#1F1F1F',
+                        echoRed: '#D60000',
+                        echoBlue: '#2563EB',
+                        textMain: '#FFFFFF',
+                        textBody: '#CCCCCC',
+                    },
+                    fontFamily: {
+                        heading: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Accordion Styles */
+        details>summary {
+            list-style: none;
+        }
+
+        details>summary::-webkit-details-marker {
+            display: none;
+        }
+
+        details[open] summary svg {
+            transform: rotate(180deg);
+        }
+
+        details[open]>div {
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(-5px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-void text-textBody font-body antialiased selection:bg-echoRed selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="/index.html" class="block group">
+                <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                    class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="/car-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
+                    Audio</a>
+                <a href="/marine-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
+                    Audio</a>
+                <a href="/tv-video.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
+                    Video</a>
+                <a href="/home-audio.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
+                    Audio</a>
+
+                <a href="/brands.html"
+                    class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
+
+                <!-- Services Dropdown -->
+                <div class="relative group">
+                    <a href="/services.html"
+                        class="flex items-center gap-1 text-sm font-medium text-echoRed transition-colors duration-300 focus:outline-none">
+                        Services
+                        <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <!-- Dropdown Menu -->
+                    <div
+                        class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                        <div class="py-2">
+                            <a href="/services-residential.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
+                            <a href="/services-office.html"
+                                class="block px-4 py-2 text-sm text-white bg-white/10 transition-colors">Office /
+                                Boardroom</a>
+                            <a href="/services-retail.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
+                                / Restaurants</a>
+                            <a href="/services-car-audio.html"
+                                class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
+                                Audio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="md:hidden text-white p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative h-[60vh] flex items-center justify-center bg-void border-b border-edge overflow-hidden">
+        <div
+            class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-gray-800/20 via-void to-void z-10">
+        </div>
+        <div class="relative z-20 text-center px-6 max-w-4xl mx-auto mt-16">
+            <h1
+                class="font-heading font-extrabold text-5xl md:text-7xl text-white mb-6 uppercase tracking-tight leading-none">
+                Office & Boardroom<br />Installations.
+            </h1>
+            <p
+                class="font-body text-xl md:text-2xl text-gray-300 font-light tracking-wide max-w-2xl mx-auto leading-relaxed">
+                The number one complaint we hear is lack of compatibility. We ensure your space works for everyone.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 1: BOARDROOM INSTALLATIONS (bg-carbon) -->
+    <section class="bg-carbon py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">Boardroom Installations</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        The number one complaint we hear from clients looking to improve their boardroom is lack of
+                        compatibility. The need for a boardroom that’s fully compatible with all available hardware and
+                        software will be essential to making the transition from working from home, to in office
+                        meetings a smooth one.
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/office-boardroom.jpg" alt="Boardroom"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-edge border border-white/5 p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        After decades of office & boardroom installations, we can provide you with a budget range.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Can Our Boardroom Be Compatible With All Hardware & Software?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        In 2021, there are many different ways to host a meeting. To ensure full compatibility, we
+                        utilize a multi-port scaler which automatically sizes the video source. If you’re using a 4K TV,
+                        the scaler upscales lower resolution video. For software, we utilize a presentation hub to
+                        mirror screens and host virtual meetings on Zoom, Teams, Skype, etc.
+                    </div>
+                </details>
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Should Our Boardroom Utilize A Projector or TV Screen?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        The main consideration is room size and layout. A projector (120″+) is best for large rooms (15+
+                        people) but requires dimmed lighting. In smaller or very bright boardrooms with large windows, a
+                        TV screen may be the best option.
+                    </div>
+                </details>
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        What Type Of Audio & Video Hardware Do We Need?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Size and layout factor heavily here. Number of people determines if you need a wide-angle webcam
+                        with zoom. Does every seat need a mic, or just one omnidirectional mic? Large boardrooms may
+                        warrant in-wall/ceiling speakers.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SMART OFFICE AUTOMATION (bg-void) -->
+    <section class="bg-void py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">Smart Office Automation</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        A distributed audio system is a clever way to achieve sound coverage for large areas in less
+                        time and with greater efficiency. This type of installation typically consists of installing
+                        speakers on the walls, ceiling, or underneath flooring.
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/smart-office-automation.jpg"
+                    alt="Smart Office Automation"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-carbon border border-edge p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        We can help you determine what type of video system will work for you.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Multi Channel Vs Multi Zone Audio
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        A multi-channel amplifier reproduces the same audio source at the same volume. A multi-zone
+                        system gives you independent control over groups of speakers in different locations (e.g., lobby
+                        vs working area).
+                        <img src="assets/office-boardroom-installations/multi-channel-vs-multizone-audio.webp"
+                            alt="Multi Channel vs Multi Zone Audio Diagram"
+                            class="mt-4 w-full h-auto rounded-lg border border-white/10">
+                    </div>
+                </details>
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Controlling Your Distributed Audio System
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        In smaller offices many find using the smartphone app easiest, and in larger offices we
+                        typically mount a tablet for an easy, centrally located control centre.
+                    </div>
+                </details>
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        How Many Speakers Do I Need?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Depends on ceiling height and layout. Rule of thumb: if you have 10 ft. ceilings, each speaker
+                        covers about 400 sq ft. Multiple speakers allow for lower, consistent volume rather than one
+                        loud speaker.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: NETWORKING (bg-carbon) -->
+    <section class="bg-carbon py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">Networking</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Ensuring your office has a strong and robust network is the single most important thing that we
+                        do. It controls your distributed video, audio, security, lighting, and virtual meetings.
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/networking.jpg" alt="Networking"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-edge border border-white/5 p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        After decades of office networking installations, we can help.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        How Many Access Points Does My Office Need?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Consider the size, layout, and construction (concrete floors? metal studs?). Also distance from
+                        the router. All these factors help determine how many WiFi access points you will have to
+                        install.
+                    </div>
+                </details>
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Does Our ISP Matter?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        As long as you are getting fast enough speeds, your choice of ISP is up to you. We are familiar
+                        with all modems and routers and will be able to work with any ISP.
+                    </div>
+                </details>
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Are There Too Many Competing Networks?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        It is possible you are getting interference. We utilize hardware and software to generate a
+                        'heat map' of WiFi coverage, including nearby networks, to ensure the least amount of
+                        interference.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: DISTRIBUTED AUDIO (bg-void) -->
+    <section class="bg-void py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">Distributed Audio</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        A distributed audio system is a clever way to achieve sound coverage for large areas in less
+                        time and with greater efficiency.
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/distributed-audio-office.jpg" alt="Distributed Audio"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-carbon border border-edge p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        We can help you determine what type of video system will work for you.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Multi Channel Vs Multi Zone Audio
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        A multi-zone system gives independent control over groups of speakers in different locations.
+                        For example, having different music playing in your office lobby vs the main working area.
+                        <img src="assets/office-boardroom-installations/multi-channel-vs-multi-zone-audio.jpg"
+                            alt="Multi Channel vs Multi Zone Audio Diagram"
+                            class="mt-4 w-full h-auto rounded-lg border border-white/10">
+                    </div>
+                </details>
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Controlling Your System
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        We typically mount a tablet for an easy, centrally located control centre in larger offices.
+                    </div>
+                </details>
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        How Many Speakers Do I Need?
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Rule of thumb: with 10 ft. ceilings, each speaker covers about 400 sq ft. This provides
+                        consistent volume across the office.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: DISTRIBUTED VIDEO (bg-carbon) -->
+    <section class="bg-carbon py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">Distributed Video</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Video is becoming more and more centralized. One source can be shared with multiple TVs. For
+                        example, multiple screens in your office can display the same source (stock information) or
+                        different sources (news channels).
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/office-distributed-video.jpg" alt="Distributed Video"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-edge border border-white/5 p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        We can help you determine what type of video system will work for you.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-void border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Controlling Your Distributed Video System
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Smaller offices may use a smartphone app or unified remote. We can also install wall switches.
+                        Distributed video allows equipment to be stored in a closet, keeping your office clean and
+                        clutter-free.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: CCTV SECURITY (bg-void) -->
+    <section class="bg-void py-20 px-6 border-b border-edge">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <!-- Left Column -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="font-heading font-bold text-3xl text-white mb-4">CCTV Security</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Video is becoming more and more centralized. One source can be shared with multiple TVs.
+                    </p>
+                </div>
+
+                <img src="assets/office-boardroom-installations/cctv-camera.jpg" alt="Security Camera"
+                    class="w-full h-64 object-cover rounded-xl border border-white/10 shadow-2xl">
+
+                <div class="bg-carbon border border-edge p-8 rounded-xl shadow-lg">
+                    <p class="text-white font-medium mb-6">
+                        We can help you determine what type of system will work for you.
+                    </p>
+                    <a href="#estimate-form"
+                        class="inline-block w-full text-center bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Begin Estimate
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column (Accordions) -->
+            <div class="space-y-4">
+                <details class="group bg-carbon border border-edge rounded-lg p-6 cursor-pointer">
+                    <summary class="flex justify-between items-center font-heading font-bold text-white text-lg">
+                        Controlling Your Security System
+                        <svg class="w-5 h-5 text-echoRed transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <div class="mt-4 text-gray-400 leading-relaxed font-light">
+                        Smaller offices may find it easiest to control through the smartphone app. Equipment can be
+                        stored in a closet to keep your office clean.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: THE ESTIMATE FORM -->
+    <section id="estimate-form" class="bg-void py-24 px-6 border-t border-edge">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-echoRed font-mono text-xs uppercase tracking-widest mb-4 font-bold block">Get
+                    Started</span>
+                <h2 class="font-heading font-extrabold text-4xl md:text-5xl text-white">Begin Business Estimate.</h2>
+            </div>
+
+            <div class="bg-carbon border border-edge rounded-xl p-8 md:p-12 shadow-2xl">
+                <form class="space-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Name -->
+                        <div>
+                            <label
+                                class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Name</label>
+                            <input type="text"
+                                class="w-full bg-edge border-none rounded px-4 py-3 text-white placeholder-gray-600 focus:ring-1 focus:ring-echoRed focus:outline-none">
+                        </div>
+                        <!-- Email -->
+                        <div>
+                            <label
+                                class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Email</label>
+                            <input type="email"
+                                class="w-full bg-edge border-none rounded px-4 py-3 text-white placeholder-gray-600 focus:ring-1 focus:ring-echoRed focus:outline-none">
+                        </div>
+                        <!-- Phone -->
+                        <div>
+                            <label
+                                class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Phone</label>
+                            <input type="tel"
+                                class="w-full bg-edge border-none rounded px-4 py-3 text-white placeholder-gray-600 focus:ring-1 focus:ring-echoRed focus:outline-none">
+                        </div>
+                        <!-- Company Name -->
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Company
+                                Name</label>
+                            <input type="text"
+                                class="w-full bg-edge border-none rounded px-4 py-3 text-white placeholder-gray-600 focus:ring-1 focus:ring-echoRed focus:outline-none">
+                        </div>
+                        <!-- Budget Range -->
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Budget
+                                Range</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full bg-edge border-none rounded px-4 py-3 text-white appearance-none focus:ring-1 focus:ring-echoRed focus:outline-none">
+                                    <option>Under $10,000</option>
+                                    <option>$10,000 - $25,000</option>
+                                    <option>$25,000 - $50,000</option>
+                                    <option>$50,000 - $100,000</option>
+                                    <option>$100,000+</option>
+                                </select>
+                                <div
+                                    class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-400">
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Type -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-4">I'm
+                            Interested In</label>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Boardroom</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Automation</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Networking</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Dist. Audio</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Dist. Video</span>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 bg-edge rounded px-4 py-3 cursor-pointer hover:bg-white/5 transition-colors group">
+                                <input type="checkbox"
+                                    class="w-4 h-4 rounded border-gray-600 text-echoRed focus:ring-echoRed bg-gray-800">
+                                <span class="text-xs md:text-sm text-gray-300 group-hover:text-white">Security</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Project
+                            Details</label>
+                        <textarea rows="4" placeholder="Tell us about the project..."
+                            class="w-full bg-edge border-none rounded px-4 py-3 text-white placeholder-gray-600 focus:ring-1 focus:ring-echoRed focus:outline-none resize-none"></textarea>
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit"
+                        class="w-full bg-white hover:bg-gray-200 text-black font-bold py-4 rounded transition-transform active:scale-95 uppercase tracking-wide text-sm">
+                        Request Estimate
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+
+            <!-- COLUMN 1: BRAND IDENTITY -->
+            <div class="space-y-6">
+                <a href="/index.html" class="block">
+                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
+                </a>
+                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: DEPARTMENTS -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                <ul class="space-y-3">
+                    <li><a href="/car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                            Starters</a></li>
+                    <li><a href="/marine-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                            Powersports</a></li>
+                    <li><a href="/home-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                            Hi-Fi</a></li>
+                    <li><a href="/tv-video.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
+                    <li><a href="/brands.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3: SERVICES -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="/services-residential.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                            Integration</a></li>
+                    <li><a href="/services-office.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                            Boardroom</a></li>
+                    <li><a href="/services-retail.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                            Hospitality</a></li>
+                    <li><a href="/services-car-audio.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
+                            Fabrication</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4: CLIENT CARE -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-3">
+                    <li><a href="/financing.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                            Application</a></li>
+                    <li><a href="/protection-plan.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                            Protection</a></li>
+                    <li><a href="/return-policy.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
+                    </li>
+                    <li><a href="/privacy-statement.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                            Statement</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 5: VISIT US -->
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                <ul class="space-y-3 mb-6">
+                    <li><a href="/about.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
+                    </li>
+                    <li><a href="/contact.html"
+                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
+                    </li>
+                </ul>
+                <div class="h-px bg-white/10 w-full mb-6"></div>
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-300">11101 – 100 St</p>
+                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
+                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                            Directions</a>
+                    </div>
+                    <a href="tel:7805381333"
+                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                        538-1333</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="bg-black border-t border-edge py-8">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+
+</html>
