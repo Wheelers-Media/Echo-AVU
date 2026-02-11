@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ï»¿<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 
 <head>
@@ -8,40 +8,17 @@
     <meta name="description"
         content="Visit the Echo AVU showroom in Grande Prairie. Experience premium audio, custom theater design, and smart home integration." />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        void: '#000000',
-                        carbon: '#0A0A0A',
-                        edge: '#1F1F1F',
-                        echoRed: '#D60000',
-                        echoBlue: '#2563EB',
-                        textMain: '#FFFFFF',
-                        textBody: '#CCCCCC',
-                    },
-                    fontFamily: {
-                        heading: ['Manrope', 'sans-serif'],
-                        body: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
+    <script>        tailwind.config = { theme: { extend: { colors: { void: '#000000', carbon: '#0A0A0A', edge: '#1F1F1F', echoRed: '#D60000', echoBlue: '#2563EB', textMain: '#FFFFFF', textBody: '#CCCCCC', }, fontFamily: { heading: ['Manrope', 'sans-serif'], body: ['Inter', 'sans-serif'], } } } }    </script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
         rel="stylesheet">
-
     <link rel="icon" type="image/png" href="/Echo-Avu-White.png" />
     <style>
         .grid-bg {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             background-size: 40px 40px;
         }
 
@@ -58,740 +35,391 @@
 </head>
 
 <body class="bg-void text-textBody font-body antialiased selection:bg-echoRed selection:text-white">
-    <div id="app">
-        <!-- NAVBAR -->
+    <div id="app"> <!-- NAVBAR -->
         <nav
             class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
-            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-                <a href="/index.html" class="block group">
-                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
-                        class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                </a>
-                <div class="hidden md:flex items-center gap-8">
-                    <a href="/car-audio.html"
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between"> <a href="/index.html"
+                    class="block group"> <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity"> </a>
+                <div class="hidden md:flex items-center gap-8"> <a href="/car-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
-                        Audio</a>
-                    <a href="/marine-audio.html"
+                        Audio</a> <a href="/marine-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
-                        Audio</a>
-                    <a href="/tv-video.html"
+                        Audio</a> <a href="/tv-video.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
-                        Video</a>
-                    <a href="/home-audio.html"
+                        Video</a> <a href="/home-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
-                        Audio</a>
-                    <a href="/brands.html"
+                        Audio</a> <a href="/brands.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
-
                     <!-- Services Dropdown -->
-                    <div class="relative group">
-                        <a href="/services.html"
+                    <div class="relative group"> <a href="/services.html"
                             class="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300 focus:outline-none">
-                            Services
-                            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
+                            Services <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M19 9l-7 7-7-7" />
-                            </svg>
-                        </a>
-                        <div
-                            class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
-                            <div class="py-2">
-                                <a href="/services-residential.html"
+                            </svg> </a>
+                        <div data-scroll-spotlight class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                            <div class="py-2"> <a href="/services-residential.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
                                 <a href="/services-office.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Office
-                                    / Boardroom</a>
-                                <a href="/services-retail.html"
+                                    / Boardroom</a> <a href="/services-retail.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
-                                    / Restaurants</a>
-                                <a href="/services-car-audio.html"
+                                    / Restaurants</a> <a href="/services-car-audio.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
-                                    Audio</a>
-                            </div>
+                                    Audio</a> </div>
                         </div>
                     </div>
-                </div>
-                <button id="mobile-menu-toggle" class="md:hidden text-white p-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                </div> <button id="mobile-menu-toggle" class="md:hidden text-white p-2"> <svg
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                         stroke="currentColor" class="w-6 h-6">
                         <path stroke-linecap="round" stroke-linejoin="round"
                             d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-                    </svg>
-                </button>
+                    </svg> </button>
             </div>
-        </nav>
-
-        <!-- SECTION 1: HERO (Split Screen) -->
+        </nav> <!-- SECTION 1: HERO (Split Screen) -->
         <section class="relative pt-20 flex flex-col lg:flex-row min-h-[90vh] bg-void">
             <!-- Left Column: Contact Info -->
             <div class="w-full lg:w-1/2 p-12 lg:p-24 flex flex-col justify-center relative z-10">
                 <div class="absolute inset-0 grid-bg opacity-20 pointer-events-none"></div>
-                <div class="relative">
-                    <span
+                <div class="relative"> <span
                         class="inline-block px-4 py-1.5 bg-echoRed text-white text-[10px] font-bold uppercase tracking-[0.3em] mb-8">Showroom</span>
                     <h1 class="font-heading font-extrabold text-5xl md:text-7xl text-white mb-8 leading-tight">Visit the
-                        <br /><span class="text-echoRed italic uppercase">Showroom.</span>
-                    </h1>
-
-                    <div class="space-y-12 max-w-md">
-                        <!-- Address & Location -->
+                        <br /><span class="text-echoRed italic uppercase">Showroom.</span> </h1>
+                    <div class="space-y-12 max-w-md"> <!-- Address & Location -->
                         <div class="flex gap-6">
-                            <div
-                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                            <div data-scroll-spotlight class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
                                         d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                                     <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                            </div>
+                                </svg> </div>
                             <div class="space-y-2">
                                 <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Location
                                 </h3>
-                                <p class="text-white text-lg font-body leading-relaxed">11101 – 100 St,<br />Grande
+                                <p class="text-white text-lg font-body leading-relaxed">11101 - 100 St,<br />Grande
                                     Prairie, AB T8V 2N2</p>
                             </div>
-                        </div>
-
-                        <!-- Contact Details -->
+                        </div> <!-- Contact Details -->
                         <div class="flex gap-6">
-                            <div
-                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                            <div data-scroll-spotlight class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
                                         d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                                </svg>
-                            </div>
+                                </svg> </div>
                             <div class="space-y-2 flex-grow">
                                 <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Contact
                                 </h3>
-                                <div class="space-y-1">
-                                    <a href="tel:7805381333"
+                                <div class="space-y-1"> <a href="tel:7805381333"
                                         class="block text-white text-xl font-bold hover:text-echoRed transition-colors tracking-tight">(780)
-                                        538-1333</a>
-                                    <a href="mailto:sales@avu.ca"
+                                        538-1333</a> <a href="mailto:sales@avu.ca"
                                         class="block text-gray-400 hover:text-white transition-colors underline underline-offset-8">sales@avu.ca</a>
                                 </div>
                             </div>
-                        </div>
-
-                        <!-- Business Hours -->
+                        </div> <!-- Business Hours -->
                         <div class="flex gap-6">
-                            <div
-                                class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
+                            <div data-scroll-spotlight class="w-12 h-12 bg-carbon border border-edge flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-echoRed" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
                                         d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                </svg>
-                            </div>
+                                </svg> </div>
                             <div class="space-y-4 flex-grow">
                                 <h3 class="text-white font-bold uppercase tracking-widest text-xs opacity-50">Hours</h3>
-                                <div class="grid grid-cols-2 gap-y-2 text-sm">
-                                    <span class="text-gray-400">Mon - Fri</span>
-                                    <span class="text-white font-bold">9:00am - 6:00pm</span>
-                                    <span class="text-gray-400">Sat</span>
-                                    <span class="text-white font-bold">10:00am - 5:00pm</span>
-                                    <span class="text-gray-400">Sun</span>
-                                    <span class="text-echoRed font-bold uppercase">Closed</span>
-                                </div>
+                                <div class="grid grid-cols-2 gap-y-2 text-sm"> <span class="text-gray-400">Mon -
+                                        Fri</span> <span class="text-white font-bold">9:00am - 6:00pm</span> <span
+                                        class="text-gray-400">Sat</span> <span class="text-white font-bold">10:00am -
+                                        5:00pm</span> <span class="text-gray-400">Sun</span> <span
+                                        class="text-echoRed font-bold uppercase">Closed</span> </div>
                             </div>
-                        </div>
-
-                        <!-- Social Links -->
-                        <div class="pt-4 flex gap-6">
-                            <a href="#"
+                        </div> <!-- Social Links -->
+                        <div class="pt-4 flex gap-6"> <a data-scroll-spotlight href="#"
                                 class="w-10 h-10 rounded-full bg-carbon border border-edge flex items-center justify-center text-gray-400 hover:text-white hover:bg-echoRed hover:border-echoRed transition-all duration-300">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                                     <path
                                         d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                                </svg>
-                            </a>
-                            <a href="#"
+                                </svg> </a> <a data-scroll-spotlight href="#"
                                 class="w-10 h-10 rounded-full bg-carbon border border-edge flex items-center justify-center text-gray-400 hover:text-white hover:bg-echoRed hover:border-echoRed transition-all duration-300">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                                     <path
                                         d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c.796 0 1.441.645 1.441 1.44s-.645 1.44-1.441 1.44c-.795 0-1.439-.645-1.439-1.44s.644-1.44 1.439-1.44z" />
-                                </svg>
-                            </a>
-                        </div>
+                                </svg> </a> </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- Right Column: The Dark Map -->
+            </div> <!-- Right Column: The Dark Map -->
             <div class="w-full lg:w-1/2 min-h-[500px] lg:h-auto overflow-hidden relative border-l border-edge">
-                <div id="map" class="absolute inset-0 w-full h-full grayscale-0"></div>
-                <!-- Interactive Overlay (Optional for feel) -->
+                <!-- MAP SECTION WITH IFRAME & STATUS LOGIC -->
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+                        // --- 1. LIVE SHOWROOM STATUS LOGIC ---
+                        function updateShowroomStatus() {
+                            const now = new Date();
+                            // Use Edmonton time (Mountain Time) for Grande Prairie
+                            const options = { timeZone: 'America/Edmonton', hour12: false, weekday: 'short', hour: 'numeric', minute: 'numeric' };
+                            const formatter = new Intl.DateTimeFormat('en-US', options);
+
+                            // Parse the formatted parts to get specific values
+                            const parts = formatter.formatToParts(now);
+                            const getPart = (type) => parts.find(p => p.type === type)?.value;
+
+                            const day = getPart('weekday'); // "Mon", "Tue", etc.
+                            const hour = parseInt(getPart('hour'), 10);
+                            const minute = parseInt(getPart('minute'), 10);
+                            const currentTime = hour + (minute / 60);
+
+                            let isOpen = false;
+
+                            // Hours:
+                            // Mon-Fri: 9:00am - 6:00pm
+                            // Sat: 10:00am - 5:00pm
+                            // Sun: Closed
+                            if (['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].includes(day)) {
+                                if (currentTime >= 9 && currentTime < 18) isOpen = true;
+                            } else if (day === 'Sat') {
+                                if (currentTime >= 10 && currentTime < 17) isOpen = true;
+                            } else {
+                                // Sunday
+                                isOpen = false;
+                            }
+
+                            const statusText = document.getElementById('status-text');
+                            const statusDot = document.getElementById('status-dot');
+
+                            if (isOpen) {
+                                statusText.textContent = "Live Showroom Status: Open Now";
+                                statusText.classList.remove('text-gray-400');
+                                statusText.classList.add('text-white', 'font-bold');
+
+                                statusDot.classList.remove('bg-echoRed', 'bg-red-500');
+                                statusDot.classList.add('bg-green-500', 'animate-pulse');
+                            } else {
+                                statusText.textContent = "Live Showroom Status: Closed";
+                                statusText.classList.remove('text-white', 'font-bold');
+                                statusText.classList.add('text-gray-400');
+
+                                statusDot.classList.remove('bg-green-500', 'animate-pulse');
+                                statusDot.classList.add('bg-echoRed');
+                            }
+                        }
+
+                        // Run immediately and update every minute
+                        updateShowroomStatus();
+                        setInterval(updateShowroomStatus, 60000);
+                    });
+                </script>
+                <div id="map-container" class="absolute inset-0 w-full h-full bg-void overflow-hidden">
+                    <!-- Dark Mode Map Filter: Inverts standard map to dark theme -->
+                    <iframe
+                        src="https://maps.google.com/maps?q=Echo+Audio+Video+Unlimited,+11101+100+St,+Grande+Prairie,+AB+T8V+2N2&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" frameborder="0"
+                        style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(95%) contrast(1.2) saturate(1.5);" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <!-- Interactive Overlay -->
                 <div class="absolute inset-x-0 bottom-0 p-8 z-10 pointer-events-none">
                     <div
-                        class="inline-flex items-center gap-3 px-6 py-3 bg-black/80 backdrop-blur-md border border-white/10 rounded-full text-xs text-white/70">
-                        <div class="w-2 h-2 rounded-full bg-echoRed animate-pulse"></div>
-                        Live Showroom Status: Open
+                        class="inline-flex items-center gap-3 px-6 py-3 bg-black/80 backdrop-blur-md border border-white/10 rounded-full text-xs text-white/70 shadow-lg">
+                        <div id="status-dot" class="w-2 h-2 rounded-full bg-echoRed"></div>
+                        <span id="status-text">Live Showroom Status: Checking...</span>
+                    </div>
+           </section>
+           <!-- FOOTER -->
+    <footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16"> <!-- COLUMN 1: BRAND IDENTITY -->
+                <div class="space-y-6"> <a href="/index.html" class="block"> <img src="/Echo-Avu-White.png"
+                            alt="Echo AVU"
+                            class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"> </a>
+                    <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                    <div class="flex gap-4"> <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                            class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook"> <svg
+                                class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg> </a> <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                            class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram"> <svg
+                                class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg> </a> </div>
+                </div> <!-- COLUMN 2: DEPARTMENTS -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                    <ul class="space-y-3">
+                        <li><a href="/car-audio.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                                Starters</a></li>
+                        <li><a href="/marine-audio.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                                Powersports</a></li>
+                        <li><a href="/home-audio.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                                Hi-Fi</a></li>
+                        <li><a href="/tv-video.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a>
+                        </li>
+                        <li><a href="/brands.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a>
+                        </li>
+                    </ul>
+                </div> <!-- COLUMN 3: SERVICES -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="/services-residential.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                                Integration</a></li>
+                        <li><a href="/services-office.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                                Boardroom</a></li>
+                        <li><a href="/services-retail.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                                Hospitality</a></li>
+                        <li><a href="/services-car-audio.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Vehicle
+                                Installations</a></li>
+                    </ul>
+                </div> <!-- COLUMN 4: CLIENT CARE -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="/financing.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                                Application</a></li>
+                        <li><a href="/protection-plan.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                                Protection</a></li>
+                        <li><a href="/return-policy.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return
+                                Policy</a> </li>
+                        <li><a href="/privacy-statement.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                                Statement</a></li>
+                    </ul>
+                </div> <!-- COLUMN 5: VISIT US -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                    <ul class="space-y-3 mb-6">
+                        <li><a href="/about.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo
+                                AVU</a> </li>
+                        <li><a href="/team.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Meet The
+                                Team</a> </li>
+                        <li><a href="/contact.html"
+                                class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact
+                                Support</a> </li>
+                    </ul>
+                    <div class="h-px bg-white/10 w-full mb-6"></div>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-gray-300">11101 100 St, Grande Prairie, AB T8V 2N2</p> <a
+                                href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2"
+                                target="_blank"
+                                class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                                Directions</a>
+                        </div> <a href="tel:7805381333"
+                            class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                            538-1333</a>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- SECTION 2: LEAVE A MESSAGE FORM -->
-        <section class="bg-carbon py-24 px-6">
-            <div class="max-w-xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2
-                        class="font-heading font-extrabold text-3xl md:text-5xl text-white mb-4 uppercase tracking-tight">
-                        Start a <span class="text-echoRed italic">Conversation.</span></h2>
-                    <p class="text-gray-400 font-light">Tell us about your project and our specialists will reach out.
-                    </p>
-                </div>
-
-                <form class="space-y-6">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Full
-                                Name</label>
-                            <input type="text" placeholder="John Doe"
-                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
-                        </div>
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Email
-                                Address</label>
-                            <input type="email" placeholder="john@example.com"
-                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Phone
-                                Number</label>
-                            <input type="tel" placeholder="(780) 555-1212"
-                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600">
-                        </div>
-                        <div class="space-y-2">
-                            <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Inquiry
-                                Topic</label>
-                            <select
-                                class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors appearance-none cursor-pointer">
-                                <option>Home Theater Design</option>
-                                <option>Car Audio Installation</option>
-                                <option>Smart Home Automation</option>
-                                <option>General Inquiry</option>
-                                <option>Service & Support</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="space-y-2">
-                        <label class="text-[10px] font-bold uppercase tracking-widest text-gray-400 px-1">Project
-                            Details</label>
-                        <textarea rows="5" placeholder="Tell us what you're dreaming of..."
-                            class="w-full bg-void border border-edge rounded-lg px-6 py-4 text-white focus:outline-none focus:border-echoRed transition-colors placeholder:text-gray-600 resize-none"></textarea>
-                    </div>
-
-                    <button type="submit"
-                        class="w-full bg-echoRed py-5 rounded-lg text-white font-bold uppercase tracking-[0.2em] text-sm hover:bg-red-700 transition-all duration-300 transform active:scale-[0.98] shadow-lg shadow-red-900/20">
-                        Send Message
-                    </button>
-                    <p class="text-center text-[10px] text-gray-500 uppercase tracking-widest">Typical response time:
-                        <span class="text-white">Under 2 hours</span>
-                    </p>
-                </form>
+        </div> <!-- BOTTOM BAR -->
+        <div class="bg-black border-t border-edge py-8">
+            <div
+                class="max-w-7xl mx-auto px-6 flex flex-col items-center justify-center gap-4 text-xs text-gray-600 text-center">
+                <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
             </div>
-        </section>
-
-        <!-- FOOTER -->
-<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
-    <div class="max-w-7xl mx-auto px-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
-
-            <!-- COLUMN 1: BRAND IDENTITY -->
-            <div class="space-y-6">
-                <a href="/index.html" class="block">
-                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
-                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
-                </a>
-                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
-                <div class="flex gap-4">
-                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
-                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
-                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- COLUMN 2: DEPARTMENTS -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
-                <ul class="space-y-3">
-                    <li><a href="/car-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
-                            Starters</a></li>
-                    <li><a href="/marine-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
-                            Powersports</a></li>
-                    <li><a href="/home-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
-                            Hi-Fi</a></li>
-                    <li><a href="/tv-video.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
-                    <li><a href="/brands.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 3: SERVICES -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
-                <ul class="space-y-3">
-                    <li><a href="/services-residential.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
-                            Integration</a></li>
-                    <li><a href="/services-office.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
-                            Boardroom</a></li>
-                    <li><a href="/services-retail.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
-                            Hospitality</a></li>
-                    <li><a href="/services-car-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
-                            Fabrication</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 4: CLIENT CARE -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
-                <ul class="space-y-3">
-                    <li><a href="/financing.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
-                            Application</a></li>
-                    <li><a href="/protection-plan.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
-                            Protection</a></li>
-                    <li><a href="/return-policy.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
-                    </li>
-                    <li><a href="/privacy-statement.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
-                            Statement</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 5: VISIT US -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
-                <ul class="space-y-3 mb-6">
-                    <li><a href="/about.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
-                    </li>
-                    <li><a href="/contact.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
-                    </li>
-                </ul>
-                <div class="h-px bg-white/10 w-full mb-6"></div>
-                <div class="space-y-4">
-                    <div>
-                        <p class="text-gray-300">11101 – 100 St</p>
-                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
-                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
-                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
-                            Directions</a>
-                    </div>
-                    <a href="tel:7805381333"
-                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
-                        538-1333</a>
-                </div>
-            </div>
-
         </div>
-    </div>
-
-    <!-- BOTTOM BAR -->
-    <div class="bg-black border-t border-edge py-8">
-        <div
-            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
-            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
-        </div>
-    </div>
-</footer>
-    </div>
-
-    <!-- MAP SCRIPT -->
-    <script>
-        function initMap() {
-            // Map Options
-            var options = {
-                zoom: 16,
-                center: { lat: 55.18045292845542, lng: -118.79430482969474 }, // Precise Store Location
-                disableDefaultUI: true, // cleaner look for premium feel
-                zoomControl: true,
-                styles: [
-                    {
-                        "featureType": "all",
-                        "elementType": "labels",
-                        "stylers": [
-                            { "visibility": "on" }
-                        ]
-                    },
-                    {
-                        "featureType": "all",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "saturation": 36 },
-                            { "color": "#000000" },
-                            { "lightness": 40 }
-                        ]
-                    },
-                    {
-                        "featureType": "all",
-                        "elementType": "labels.text.stroke",
-                        "stylers": [
-                            { "visibility": "on" },
-                            { "color": "#000000" },
-                            { "lightness": 16 }
-                        ]
-                    },
-                    {
-                        "featureType": "all",
-                        "elementType": "labels.icon",
-                        "stylers": [
-                            { "visibility": "off" }
-                        ]
-                    },
-                    {
-                        "featureType": "administrative",
-                        "elementType": "geometry.fill",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 20 }
-                        ]
-                    },
-                    {
-                        "featureType": "administrative",
-                        "elementType": "geometry.stroke",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 17 },
-                            { "weight": 1.2 }
-                        ]
-                    },
-                    {
-                        "featureType": "administrative.locality",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "color": "#c4c4c4" }
-                        ]
-                    },
-                    {
-                        "featureType": "administrative.neighborhood",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "color": "#707070" }
-                        ]
-                    },
-                    {
-                        "featureType": "landscape",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 20 }
-                        ]
-                    },
-                    {
-                        "featureType": "poi",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 21 },
-                            { "visibility": "on" }
-                        ]
-                    },
-                    {
-                        "featureType": "poi.business",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "visibility": "on" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.highway",
-                        "elementType": "geometry.fill",
-                        "stylers": [
-                            { "color": "#be2026" },
-                            { "lightness": "0" },
-                            { "visibility": "on" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.highway",
-                        "elementType": "geometry.stroke",
-                        "stylers": [
-                            { "visibility": "off" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.highway",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "visibility": "off" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.highway",
-                        "elementType": "labels.text.stroke",
-                        "stylers": [
-                            { "visibility": "off" },
-                            { "hue": "#ff000a" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.arterial",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 18 }
-                        ]
-                    },
-                    {
-                        "featureType": "road.arterial",
-                        "elementType": "geometry.fill",
-                        "stylers": [
-                            { "color": "#575757" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.arterial",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "color": "#ffffff" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.arterial",
-                        "elementType": "labels.text.stroke",
-                        "stylers": [
-                            { "color": "#2c2c2c" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.local",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 16 }
-                        ]
-                    },
-                    {
-                        "featureType": "road.local",
-                        "elementType": "labels.text.fill",
-                        "stylers": [
-                            { "color": "#999999" }
-                        ]
-                    },
-                    {
-                        "featureType": "road.local",
-                        "elementType": "labels.text.stroke",
-                        "stylers": [
-                            { "saturation": "-52" }
-                        ]
-                    },
-                    {
-                        "featureType": "transit",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 19 }
-                        ]
-                    },
-                    {
-                        "featureType": "water",
-                        "elementType": "geometry",
-                        "stylers": [
-                            { "color": "#000000" },
-                            { "lightness": 17 }
-                        ]
-                    }
-                ]
-            };
-
-            // Render Map
-            var map = new google.maps.Map(document.getElementById('map'), options);
-
-            // Add Marker for Echo AVU
-            var marker = new google.maps.Marker({
-                position: { lat: 55.18045292845542, lng: -118.79430482969474 },
-                map: map,
-                title: 'Echo Audio Video Unlimited',
-                icon: 'http://maps.google.com/mapfiles/ms/icons/red-dot.png' // Red marker
-            });
-        }
-    </script>
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDloOhFIuY096-eUa_aNi87nq46lN4093o&callback=initMap"
-        async defer></script>
-    <script type="module" src="/main.js"></script>
-    <!-- MOBILE MENU OVERLAY (Slide-Over) -->
+    </footer>
     <div id="mobile-menu-overlay"
         class="fixed inset-0 z-40 bg-void transform translate-x-full transition-transform duration-500 ease-out flex flex-col h-[100dvh]">
-
         <!-- HEADER (Inside Overlay) -->
-        <div class="flex items-center justify-between p-6 border-b border-white/10 bg-void shrink-0">
-            <span class="text-gray-500 text-xs font-body tracking-widest uppercase">Audio. Video. Unlimited.</span>
-            <!-- Close Button connects to same toggle logic -->
-            <button id="mobile-menu-close" class="text-white p-2 focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="flex items-center justify-between p-6 border-b border-white/10 bg-void shrink-0"> <span
+                class="text-gray-500 text-xs font-body tracking-widest uppercase">Audio. Video. Unlimited.</span>
+            <!-- Close Button connects to same toggle logic --> <button id="mobile-menu-close"
+                class="text-white p-2 focus:outline-none"> <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
-        </div>
-
-        <!-- CONTENT (Scrollable) -->
-        <div class="overflow-y-auto flex-1 p-6 space-y-8 pb-32">
-
-            <!-- ACCORDION 1: DEPARTMENTS -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+                </svg> </button> </div> <!-- CONTENT (Scrollable) -->
+        <div class="overflow-y-auto flex-1 p-6 space-y-8 pb-32"> <!-- ACCORDION 1: DEPARTMENTS -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Departments
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Departments <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/car-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Car
-                        Audio & Starters</a>
-                    <a href="/marine-audio.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Marine & Powersports</a>
-                    <a href="/home-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Home
-                        Audio & Hi-Fi</a>
-                    <a href="/tv-video.html" class="block text-gray-400 hover:text-white transition-colors py-1">TV &
-                        Cinema</a>
-                    <a href="/brands.html" class="block text-gray-400 hover:text-white transition-colors py-1">Our
-                        Brands</a>
-                    <a href="/deals.html"
-                        class="block text-echoRed font-bold hover:text-white transition-colors py-1">Deals</a>
-                </div>
-            </details>
-
-            <!-- ACCORDION 2: SERVICES -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/car-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Car Audio & Starters</a> <a
+                        href="/marine-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Marine & Powersports</a> <a
+                        href="/home-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Home
+                        Audio & Hi-Fi</a> <a href="/tv-video.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">TV & Cinema</a> <a
+                        href="/brands.html" class="block text-gray-400 hover:text-white transition-colors py-1">Our
+                        Brands</a> </div>
+            </details> <!-- ACCORDION 2: SERVICES -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Services
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Services <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/services-residential.html"
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/services-residential.html"
                         class="block text-gray-400 hover:text-white transition-colors py-1">Residential Integration</a>
                     <a href="/services-office.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Office & Boardroom</a>
-                    <a href="/services-retail.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Retail & Hospitality</a>
-                    <a href="/services-car-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Office & Boardroom</a> <a
+                        href="/services-retail.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Retail & Hospitality</a> <a
+                        href="/services-car-audio.html"
                         class="block text-gray-400 hover:text-white transition-colors py-1">Vehicle Installations</a>
                 </div>
-            </details>
-
-            <!-- ACCORDION 3: SUPPORT -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+            </details> <!-- ACCORDION 3: SUPPORT -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Support
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Support <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/financing.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Financing Application</a>
-                    <a href="/protection-plan.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Guaranteed Protection</a>
-                    <a href="/return-policy.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Return Policy</a>
-                    <a href="/privacy-statement.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Privacy Statement</a>
-                </div>
-            </details>
-
-            <!-- SECTION 4: VISIT US -->
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/financing.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Financing Application</a> <a
+                        href="/protection-plan.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Guaranteed Protection</a> <a
+                        href="/return-policy.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Return Policy</a> <a
+                        href="/privacy-statement.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Privacy Statement</a> </div>
+            </details> <!-- SECTION 4: VISIT US -->
             <div class="space-y-6 pt-2">
-                <div class="space-y-3">
-                    <a href="/about.html"
+                <div class="space-y-3"> <a href="/about.html"
                         class="block text-xl font-heading font-bold text-white hover:text-echoRed transition-colors">About
-                        Echo AVU</a>
-                    <a href="/contact.html"
+                        Echo AVU</a> <a href="/contact.html"
                         class="block text-xl font-heading font-bold text-white hover:text-echoRed transition-colors">Contact
-                        Support</a>
-                </div>
-
+                        Support</a> </div>
                 <div class="space-y-4 pt-4 border-t border-white/5">
                     <div>
-                        <p class="text-gray-400 text-sm">11101 â€“ 100 St</p>
-                        <p class="text-gray-400 text-sm">Grande Prairie, AB T8V 2N2</p>
-                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                        <p class="text-gray-400 text-sm">11101 100 St</p>
+                        <p class="text-gray-400 text-sm">Grande Prairie, AB T8V 2N2</p> <a
+                            href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
                             class="inline-block mt-2 text-echoRed font-bold text-sm tracking-wide uppercase hover:text-white transition-colors">
-                            Get Directions &rarr;
-                        </a>
-                    </div>
-                    <a href="tel:7805381333"
+                            Get Directions &rarr; </a>
+                    </div> <a href="tel:7805381333"
                         class="block text-3xl font-heading font-bold text-white hover:text-echoRed transition-colors">
-                        (780) 538-1333
-                    </a>
+                        (780) 538-1333 </a>
                 </div>
-            </div>
-
-            <!-- FOOTER -->
-            <div class="pt-8 mt-4 border-t border-white/10">
-                <p class="text-gray-600 text-xs text-center">&copy; 2026 Echo Audio Video Unlimited.</p>
-            </div>
-
-        </div>
-    </div>
-    <script>
-        // Mobile Menu Logic
-        document.addEventListener('DOMContentLoaded', () => {
-            const toggleBtn = document.getElementById('mobile-menu-toggle');
-            const closeBtn = document.getElementById('mobile-menu-close');
-            const overlay = document.getElementById('mobile-menu-overlay');
-            const body = document.body;
-
-            function toggleMenu() {
-                const isClosed = overlay.classList.contains('translate-x-full');
-                if (isClosed) {
-                    // Open Menu
-                    overlay.classList.remove('translate-x-full');
-                    if(toggleBtn) toggleBtn.classList.add('menu-open'); // For hamburger animation
-                    body.style.overflow = 'hidden'; // Prevent background scrolling
-                } else {
-                    // Close Menu
-                    overlay.classList.add('translate-x-full');
-                    if(toggleBtn) toggleBtn.classList.remove('menu-open');
-                    body.style.overflow = '';
-                }
-            }
-
-            if (toggleBtn) toggleBtn.addEventListener('click', toggleMenu);
-            if (closeBtn) closeBtn.addEventListener('click', toggleMenu);
-
-            // Optional: Close menu when clicking separate links inside (if meaningful for UX)
-            // const links = overlay.querySelectorAll('a');
-            // links.forEach(link => link.addEventListener('click', toggleMenu));
-        });
-    </script>
+            </div> <!-- INLINE MOBILE MENU SCRIPT -->
+            <script>      document.addEventListener('DOMContentLoaded', () => { const toggleBtn = document.getElementById('mobile-menu-toggle'); const closeBtn = document.getElementById('mobile-menu-close'); const overlay = document.getElementById('mobile-menu-overlay'); const body = document.body; function toggleMenu() { const isClosed = overlay.classList.contains('translate-x-full'); if (isClosed) { overlay.classList.remove('translate-x-full'); if (toggleBtn) toggleBtn.classList.add('menu-open'); body.style.overflow = 'hidden'; } else { overlay.classList.add('translate-x-full'); if (toggleBtn) toggleBtn.classList.remove('menu-open'); body.style.overflow = ''; } } if (toggleBtn) toggleBtn.addEventListener('click', toggleMenu); if (closeBtn) closeBtn.addEventListener('click', toggleMenu); });    </script>
+            <!-- MAIN JS (Global logic + Scroll Effects) -->
+            <script type="module" src="/main.js"></script>
 </body>
 
 </html>
 
+</html>

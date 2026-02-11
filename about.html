@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 
 <head>
@@ -8,40 +8,17 @@
     <meta name="description"
         content="Locally owned and operated for over 41 years. Echo AVU is the Peace Region's premier destination for high-fidelity audio and video integration." />
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        void: '#000000',
-                        carbon: '#0A0A0A',
-                        edge: '#1F1F1F',
-                        echoRed: '#D60000',
-                        echoBlue: '#2563EB',
-                        textMain: '#FFFFFF',
-                        textBody: '#CCCCCC',
-                    },
-                    fontFamily: {
-                        heading: ['Manrope', 'sans-serif'],
-                        body: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
+    <script>        tailwind.config = { theme: { extend: { colors: { void: '#000000', carbon: '#0A0A0A', edge: '#1F1F1F', echoRed: '#D60000', echoBlue: '#2563EB', textMain: '#FFFFFF', textBody: '#CCCCCC', }, fontFamily: { heading: ['Manrope', 'sans-serif'], body: ['Inter', 'sans-serif'], } } } }    </script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@600;700;800&display=swap"
         rel="stylesheet">
-
     <link rel="icon" type="image/png" href="/Echo-Avu-White.png" />
     <style>
         .grid-bg {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             background-size: 40px 40px;
         }
     </style>
@@ -49,72 +26,51 @@
 
 <body class="bg-void text-textBody font-body antialiased selection:bg-echoRed selection:text-white"
     style="background-color: #000000;">
-    <div id="app">
-        <!-- NAVBAR -->
+    <div id="app"> <!-- NAVBAR -->
         <nav
             class="fixed top-0 w-full z-50 transition-all duration-300 bg-black/80 backdrop-blur-md border-b border-white/5">
-            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-                <a href="/index.html" class="block group">
-                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
-                        class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity">
-                </a>
-                <div class="hidden md:flex items-center gap-8">
-                    <a href="/car-audio.html"
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between"> <a href="/index.html"
+                    class="block group"> <img src="/Echo-Avu-White.png" alt="Echo AVU"
+                        class="h-10 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity"> </a>
+                <div class="hidden md:flex items-center gap-8"> <a href="/car-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Car
-                        Audio</a>
-                    <a href="/marine-audio.html"
+                        Audio</a> <a href="/marine-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Marine
-                        Audio</a>
-                    <a href="/tv-video.html"
+                        Audio</a> <a href="/tv-video.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">TV /
-                        Video</a>
-                    <a href="/home-audio.html"
+                        Video</a> <a href="/home-audio.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Home
-                        Audio</a>
-                    <a href="/brands.html"
+                        Audio</a> <a href="/brands.html"
                         class="text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">Brands</a>
-
                     <!-- Services Dropdown -->
-                    <div class="relative group">
-                        <a href="/services.html"
+                    <div class="relative group"> <a href="/services.html"
                             class="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300 focus:outline-none">
-                            Services
-                            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
+                            Services <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M19 9l-7 7-7-7" />
-                            </svg>
-                        </a>
-                        <!-- Dropdown Menu -->
-                        <div
-                            class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
-                            <div class="py-2">
-                                <a href="/services-residential.html"
+                            </svg> </a> <!-- Dropdown Menu -->
+                        <div data-scroll-spotlight class="absolute right-0 mt-2 w-56 bg-carbon border border-edge rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50">
+                            <div class="py-2"> <a href="/services-residential.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Residential</a>
                                 <a href="/services-office.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Office
-                                    / Boardroom</a>
-                                <a href="/services-retail.html"
+                                    / Boardroom</a> <a href="/services-retail.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Retail
-                                    / Restaurants</a>
-                                <a href="/services-car-audio.html"
+                                    / Restaurants</a> <a href="/services-car-audio.html"
                                     class="block px-4 py-2 text-sm text-gray-300 hover:bg-white/5 hover:text-white transition-colors">Car
                                     Audio</a>
                             </div>
                         </div>
                     </div>
-                </div>
-                <button id="mobile-menu-toggle" class="md:hidden text-white p-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                </div> <button id="mobile-menu-toggle" class="md:hidden text-white p-2"> <svg
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                         stroke="currentColor" class="w-6 h-6">
                         <path stroke-linecap="round" stroke-linejoin="round"
                             d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-                    </svg>
-                </button>
+                    </svg> </button>
             </div>
-        </nav>
-
-        <!-- SECTION 1: HERO (The Legacy) -->
+        </nav> <!-- SECTION 1: HERO (The Legacy) -->
         <header
             class="relative pt-48 pb-32 flex items-center justify-center overflow-hidden bg-void border-b border-edge">
             <div class="absolute inset-0 grid-bg opacity-30 pointer-events-none"></div>
@@ -122,52 +78,40 @@
                 <div class="text-echoRed font-mono text-sm uppercase tracking-[0.3em] mb-4">Since 1983</div>
                 <h1
                     class="font-heading font-extrabold text-5xl md:text-8xl text-white mb-8 uppercase tracking-tighter leading-none">
-                    Four Decades of <br />
-                    <span class="text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-600">Audio
-                        Excellence</span>.
-                </h1>
+                    Four Decades of <br /> <span
+                        class="text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-600">Audio
+                        Excellence</span>. </h1>
                 <p
                     class="font-body text-lg md:text-2xl text-textBody max-w-3xl mx-auto font-light tracking-wide leading-relaxed">
                     Locally owned. Nationally recognized. The Peace Region's premier destination for high-fidelity audio
-                    and video integration.
-                </p>
+                    and video integration. </p>
             </div>
-        </header>
-
-        <!-- SECTION 2: THE ORIGIN STORY (Split Screen) -->
+        </header> <!-- SECTION 2: THE ORIGIN STORY (Split Screen) -->
         <section class="bg-void overflow-hidden">
-            <div class="flex flex-col lg:flex-row min-h-[600px]">
-                <!-- Image Side -->
-                <div class="lg:w-1/2 relative min-h-[400px]">
-                    <img src="/assets/about/DSC01747.jpg" alt="The Echo AVU Team"
-                        class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 transition-all duration-700">
+            <div class="flex flex-col lg:flex-row min-h-[600px]"> <!-- Image Side -->
+                <div data-scroll-spotlight class="lg:w-1/2 relative min-h-[400px] group overflow-hidden"> <img
+                        src="/assets/about/DSC01747.jpg" alt="The Echo AVU Team"
+                        class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 hover:scale-110 group-[.in-view]:grayscale-0 group-[.in-view]:scale-110 transition-all duration-700">
                     <div class="absolute inset-0 bg-gradient-to-r from-void via-transparent to-transparent lg:hidden">
                     </div>
-                </div>
-                <!-- Text Side -->
+                </div> <!-- Text Side -->
                 <div class="lg:w-1/2 flex items-center p-12 lg:p-24 bg-void">
                     <div class="max-w-xl">
                         <h2
                             class="font-heading font-bold text-4xl md:text-5xl text-white mb-8 border-l-4 border-echoRed pl-8">
-                            Deep Roots in <br />Grande Prairie.
-                        </h2>
-                        <p class="text-textBody text-lg leading-relaxed mb-8 font-light">
-                            We work and play in the same community as you. For over 41 years, Echo AVU has stood the
-                            test of time in an ever-changing industry while many others have come and gone. Why? Because
-                            we don't just sell boxes; we sell experiences.
-                        </p>
-                        <div class="bg-carbon border border-edge p-6 rounded-lg">
-                            <p class="text-white italic font-medium leading-relaxed">
-                                "We pride ourselves on the knowledge and innovation that keeps us one step ahead of the
-                                competition."
-                            </p>
+                            Deep Roots in <br />Grande Prairie. </h2>
+                        <p class="text-textBody text-lg leading-relaxed mb-8 font-light"> We work and play in the same
+                            community as you. For over 41 years, Echo AVU has stood the test of time in an ever-changing
+                            industry while many others have come and gone. Why? Because we don't just sell boxes; we
+                            sell experiences. </p>
+                        <div data-scroll-spotlight class="bg-carbon border border-edge p-6 rounded-lg">
+                            <p class="text-white italic font-medium leading-relaxed"> "We pride ourselves on the
+                                knowledge and innovation that keeps us one step ahead of the competition." </p>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- SECTION 3: THE ECHO DIFFERENCE (3-Column Grid) -->
+        </section> <!-- SECTION 3: THE ECHO DIFFERENCE (3-Column Grid) -->
         <section class="bg-carbon py-24 px-6 border-y border-edge">
             <div class="max-w-7xl mx-auto">
                 <div class="text-center mb-20">
@@ -176,12 +120,11 @@
                         The Echo Difference.</h2>
                     <div class="w-24 h-1 bg-echoRed mx-auto"></div>
                 </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                    <!-- Card 1: Expertise -->
-                    <div
-                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed transition-all duration-300 hover:-translate-y-2">
-                        <div class="mb-8 text-echoRed group-hover:scale-110 transition-transform duration-300">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12"> <!-- Card 1: Expertise -->
+                    <div data-scroll-spotlight
+                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed [&.in-view]:border-echoRed transition-all duration-300 hover:-translate-y-2 [&.in-view]:-translate-y-2">
+                        <div
+                            class="mb-8 text-echoRed group-hover:scale-110 group-[.in-view]:scale-110 transition-transform duration-300">
                             <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-award">
@@ -193,14 +136,12 @@
                         <h3 class="font-heading font-bold text-2xl text-white mb-4">Expertise</h3>
                         <p class="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors">
                             Our team lives and breathes this technology. We don't read spec sheets; we test gear in
-                            real-world scenarios.
-                        </p>
-                    </div>
-
-                    <!-- Card 2: Custom Integration -->
-                    <div
-                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed transition-all duration-300 hover:-translate-y-2">
-                        <div class="mb-8 text-echoRed group-hover:scale-110 transition-transform duration-300">
+                            real-world scenarios. </p>
+                    </div> <!-- Card 2: Custom Integration -->
+                    <div data-scroll-spotlight
+                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed [&.in-view]:border-echoRed transition-all duration-300 hover:-translate-y-2 [&.in-view]:-translate-y-2">
+                        <div
+                            class="mb-8 text-echoRed group-hover:scale-110 group-[.in-view]:scale-110 transition-transform duration-300">
                             <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-wrench">
@@ -211,14 +152,12 @@
                         <h3 class="font-heading font-bold text-2xl text-white mb-4">Custom Integration</h3>
                         <p class="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors">
                             From complex car audio fabrication to invisible home automation. If you can dream it, we can
-                            build it.
-                        </p>
-                    </div>
-
-                    <!-- Card 3: Support -->
-                    <div
-                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed transition-all duration-300 hover:-translate-y-2">
-                        <div class="mb-8 text-echoRed group-hover:scale-110 transition-transform duration-300">
+                            build it. </p>
+                    </div> <!-- Card 3: Support -->
+                    <div data-scroll-spotlight
+                        class="group p-8 bg-void border border-edge rounded-xl hover:border-echoRed [&.in-view]:border-echoRed transition-all duration-300 hover:-translate-y-2 [&.in-view]:-translate-y-2">
+                        <div
+                            class="mb-8 text-echoRed group-hover:scale-110 group-[.in-view]:scale-110 transition-transform duration-300">
                             <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
                                 fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
                                 stroke-linejoin="round" class="lucide lucide-shield-check">
@@ -227,362 +166,269 @@
                             </svg>
                         </div>
                         <h3 class="font-heading font-bold text-2xl text-white mb-4">Support</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors">
-                            We service what we sell. When you buy from Echo, you get lifetime support from
-                            factory-trained technicians.
-                        </p>
+                        <p class="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors"> We
+                            service what we sell. When you buy from Echo, you get lifetime support from factory-trained
+                            technicians. </p>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- SECTION 4: THE VIRTUAL TOUR (Showroom Gallery) -->
+        </section> <!-- SECTION 4: THE VIRTUAL TOUR (Showroom Gallery) -->
         <section class="bg-void py-24 px-6">
             <div class="max-w-7xl mx-auto">
                 <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
                     <div>
                         <h2 class="font-heading font-bold text-4xl text-white mb-4">Experience It Live.</h2>
-                        <p class="text-gray-400 text-lg font-light max-w-xl">
-                            The internet can't demonstrate goosebumps. Visit our state-of-the-art showroom to hear, see,
-                            and feel the technology.
-                        </p>
-                    </div>
-                    <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                        <p class="text-gray-400 text-lg font-light max-w-xl"> The internet can't demonstrate goosebumps.
+                            Visit our state-of-the-art showroom to hear, see, and feel the technology. </p>
+                    </div> <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
                         class="bg-echoRed hover:bg-red-700 text-white font-bold py-4 px-10 rounded transition-transform active:scale-95 uppercase tracking-widest text-sm shadow-lg shadow-echoRed/20">
-                        Get Directions
-                    </a>
+                        Get Directions </a>
                 </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <!-- Img 1: Theater -->
-                    <div class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"> <!-- Img 1: Theater -->
+                    <div data-scroll-spotlight class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
                         <img src="/assets/about/showroom-theater.jpg" alt="Home Theater Showroom"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-[.in-view]:scale-110 grayscale hover:grayscale-0 group-[.in-view]:grayscale-0">
                         <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
                             <span class="text-white font-bold tracking-wider uppercase text-sm">The Theater Room</span>
                         </div>
-                    </div>
-                    <!-- Img 2: Floor -->
-                    <div class="group relative overflow-hidden rounded-xl h-80">
-                        <img src="/assets/about/showroom-floor.jpg" alt="Showroom Floor"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
+                    </div> <!-- Img 2: Floor -->
+                    <div data-scroll-spotlight class="group relative overflow-hidden rounded-xl h-80"> <img
+                            src="/assets/about/showroom-floor.jpg" alt="Showroom Floor"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-[.in-view]:scale-110 grayscale hover:grayscale-0 group-[.in-view]:grayscale-0">
                         <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
                             <span class="text-white font-bold tracking-wider uppercase text-sm">Main Gallery</span>
                         </div>
-                    </div>
-                    <!-- Img 3: Car Bay -->
-                    <div class="group relative overflow-hidden rounded-xl h-80">
-                        <img src="/assets/about/showroom-car.jpg" alt="Custom Car Audio Bay"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
+                    </div> <!-- Img 3: Car Bay -->
+                    <div data-scroll-spotlight class="group relative overflow-hidden rounded-xl h-80"> <img
+                            src="/assets/about/showroom-car.jpg" alt="Custom Car Audio Bay"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-[.in-view]:scale-110 grayscale hover:grayscale-0 group-[.in-view]:grayscale-0">
                         <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
                             <span class="text-white font-bold tracking-wider uppercase text-sm">Car Audio Bay</span>
                         </div>
-                    </div>
-                    <!-- Img 4: Audio Wall -->
-                    <div class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
+                    </div> <!-- Img 4: Audio Wall -->
+                    <div data-scroll-spotlight class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
                         <img src="/assets/about/showroom-hifi.jpg" alt="High-Fidelity Audio Wall"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-[.in-view]:scale-110 grayscale hover:grayscale-0 group-[.in-view]:grayscale-0">
                         <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
                             <span class="text-white font-bold tracking-wider uppercase text-sm">The Hi-Fi Wall</span>
                         </div>
-                    </div>
-
-                    <!-- Img 5: Security Display -->
-                    <div class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
+                    </div> <!-- Img 5: Security Display -->
+                    <div data-scroll-spotlight class="group relative overflow-hidden rounded-xl h-80 lg:col-span-2">
                         <img src="/assets/about/DSC03712.jpg" alt="Security Systems Display"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-500">
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-[.in-view]:scale-110 grayscale hover:grayscale-0 group-[.in-view]:grayscale-0">
+                        <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
                         </div>
-                        <div class="absolute bottom-6 left-6 right-6">
-                            <span class="text-white font-bold tracking-wider uppercase text-sm">Security Systems</span>
+                        <div class="absolute bottom-6 left-6 right-6"> <span
+                                class="text-white font-bold tracking-wider uppercase text-sm">Security Systems</span>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- FOOTER -->
-<footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
-    <div class="max-w-7xl mx-auto px-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
-
-            <!-- COLUMN 1: BRAND IDENTITY -->
-            <div class="space-y-6">
-                <a href="/index.html" class="block">
-                    <img src="/Echo-Avu-White.png" alt="Echo AVU"
-                        class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity">
-                </a>
-                <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
-                <div class="flex gap-4">
-                    <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
-                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                        </svg>
-                    </a>
-                    <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
-                        class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram">
-                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
-                        </svg>
-                    </a>
-                </div>
+        </section> <!-- TEAM CTA Section -->
+        <section class="py-24 bg-void border-t border-white/5 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white mb-6">Meet the Experts.</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto mb-10 text-lg font-light leading-relaxed"> Our team is our
+                    greatest asset. See the faces behind the craftsmanship. </p> <a href="/team.html"
+                    class="inline-block bg-echoRed hover:bg-red-700 text-white font-bold py-4 px-10 rounded-full transition-all duration-300 uppercase tracking-widest text-sm hover:scale-105 shadow-lg shadow-red-900/20">
+                    Meet The Team </a>
             </div>
-
-            <!-- COLUMN 2: DEPARTMENTS -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
-                <ul class="space-y-3">
-                    <li><a href="/car-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
-                            Starters</a></li>
-                    <li><a href="/marine-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
-                            Powersports</a></li>
-                    <li><a href="/home-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
-                            Hi-Fi</a></li>
-                    <li><a href="/tv-video.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV & Cinema</a></li>
-                    <li><a href="/brands.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our Brands</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 3: SERVICES -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
-                <ul class="space-y-3">
-                    <li><a href="/services-residential.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
-                            Integration</a></li>
-                    <li><a href="/services-office.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
-                            Boardroom</a></li>
-                    <li><a href="/services-retail.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
-                            Hospitality</a></li>
-                    <li><a href="/services-car-audio.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Custom
-                            Fabrication</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 4: CLIENT CARE -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
-                <ul class="space-y-3">
-                    <li><a href="/financing.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
-                            Application</a></li>
-                    <li><a href="/protection-plan.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
-                            Protection</a></li>
-                    <li><a href="/return-policy.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return Policy</a>
-                    </li>
-                    <li><a href="/privacy-statement.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
-                            Statement</a></li>
-                </ul>
-            </div>
-
-            <!-- COLUMN 5: VISIT US -->
-            <div>
-                <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
-                <ul class="space-y-3 mb-6">
-                    <li><a href="/about.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo AVU</a>
-                    </li>
-                    <li><a href="/contact.html"
-                            class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact Support</a>
-                    </li>
-                </ul>
-                <div class="h-px bg-white/10 w-full mb-6"></div>
-                <div class="space-y-4">
+        </section> <!-- FOOTER -->
+        <footer class="bg-void border-t border-white/10 py-16 font-body text-sm">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+                    <!-- COLUMN 1: BRAND IDENTITY -->
+                    <div class="space-y-6"> <a href="/index.html" class="block"> <img src="/Echo-Avu-White.png"
+                                alt="Echo AVU"
+                                class="h-12 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"> </a>
+                        <p class="text-gray-500 text-xs tracking-wider uppercase">Audio. Video. Unlimited.</p>
+                        <div class="flex gap-4"> <a href="https://www.facebook.com/EchoAVUGP" target="_blank"
+                                class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Facebook"> <svg
+                                    class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg> </a> <a href="https://www.instagram.com/echoaudiovideounlimited/" target="_blank"
+                                class="text-gray-400 hover:text-echoRed transition-colors" aria-label="Instagram"> <svg
+                                    class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg> </a> </div>
+                    </div> <!-- COLUMN 2: DEPARTMENTS -->
                     <div>
-                        <p class="text-gray-300">11101 � 100 St</p>
-                        <p class="text-gray-300">Grande Prairie, AB T8V 2N2</p>
-                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
-                            class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
-                            Directions</a>
+                        <h4 class="text-white font-bold uppercase tracking-wider mb-6">Departments</h4>
+                        <ul class="space-y-3">
+                            <li><a href="/car-audio.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Car Audio &
+                                    Starters</a></li>
+                            <li><a href="/marine-audio.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Marine &
+                                    Powersports</a></li>
+                            <li><a href="/home-audio.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Home Audio &
+                                    Hi-Fi</a></li>
+                            <li><a href="/tv-video.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">TV &
+                                    Cinema</a></li>
+                            <li><a href="/brands.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Our
+                                    Brands</a></li>
+                        </ul>
+                    </div> <!-- COLUMN 3: SERVICES -->
+                    <div>
+                        <h4 class="text-white font-bold uppercase tracking-wider mb-6">Services</h4>
+                        <ul class="space-y-3">
+                            <li><a href="/services-residential.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Residential
+                                    Integration</a></li>
+                            <li><a href="/services-office.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Office &
+                                    Boardroom</a></li>
+                            <li><a href="/services-retail.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Retail &
+                                    Hospitality</a></li>
+                            <li><a href="/services-car-audio.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Vehicle
+                                    Installations</a></li>
+                        </ul>
+                    </div> <!-- COLUMN 4: CLIENT CARE -->
+                    <div>
+                        <h4 class="text-white font-bold uppercase tracking-wider mb-6">Support</h4>
+                        <ul class="space-y-3">
+                            <li><a href="/financing.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Financing
+                                    Application</a></li>
+                            <li><a href="/protection-plan.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Guaranteed
+                                    Protection</a></li>
+                            <li><a href="/return-policy.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Return
+                                    Policy</a> </li>
+                            <li><a href="/privacy-statement.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Privacy
+                                    Statement</a></li>
+                        </ul>
+                    </div> <!-- COLUMN 5: VISIT US -->
+                    <div>
+                        <h4 class="text-white font-bold uppercase tracking-wider mb-6">Visit Us</h4>
+                        <ul class="space-y-3 mb-6">
+                            <li><a href="/about.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">About Echo
+                                    AVU</a> </li>
+                            <li><a href="/team.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Meet The
+                                    Team</a> </li>
+                            <li><a href="/contact.html"
+                                    class="text-gray-400 hover:text-echoRed transition-colors duration-200">Contact
+                                    Support</a> </li>
+                        </ul>
+                        <div class="h-px bg-white/10 w-full mb-6"></div>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-gray-300">11101 100 St, Grande Prairie, AB T8V 2N2</p> <a
+                                    href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2"
+                                    target="_blank"
+                                    class="inline-block mt-2 text-echoRed text-sm underline hover:text-white transition-colors">Get
+                                    Directions</a>
+                            </div> <a href="tel:7805381333"
+                                class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
+                                538-1333</a>
+                        </div>
                     </div>
-                    <a href="tel:7805381333"
-                        class="block text-white font-bold text-lg hover:text-echoRed transition-colors">(780)
-                        538-1333</a>
+                </div>
+            </div> <!-- BOTTOM BAR -->
+            <div class="bg-black border-t border-edge py-8">
+                <div
+                    class="max-w-7xl mx-auto px-6 flex flex-col items-center justify-center gap-4 text-xs text-gray-600 text-center">
+                    <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
                 </div>
             </div>
-
-        </div>
+        </footer>
     </div>
-
-    <!-- BOTTOM BAR -->
-    <div class="bg-black border-t border-edge py-8">
-        <div
-            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-600">
-            <p>&copy; 2026 Echo Audio Video Unlimited. All rights reserved.</p>
-        </div>
-    </div>
-</footer>
-    </div>
-    <script type="module" src="/main.js"></script>
-    <!-- MOBILE MENU OVERLAY (Slide-Over) -->
     <div id="mobile-menu-overlay"
         class="fixed inset-0 z-40 bg-void transform translate-x-full transition-transform duration-500 ease-out flex flex-col h-[100dvh]">
-
         <!-- HEADER (Inside Overlay) -->
-        <div class="flex items-center justify-between p-6 border-b border-white/10 bg-void shrink-0">
-            <span class="text-gray-500 text-xs font-body tracking-widest uppercase">Audio. Video. Unlimited.</span>
-            <!-- Close Button connects to same toggle logic -->
-            <button id="mobile-menu-close" class="text-white p-2 focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="flex items-center justify-between p-6 border-b border-white/10 bg-void shrink-0"> <span
+                class="text-gray-500 text-xs font-body tracking-widest uppercase">Audio. Video. Unlimited.</span>
+            <!-- Close Button connects to same toggle logic --> <button id="mobile-menu-close"
+                class="text-white p-2 focus:outline-none"> <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
-        </div>
-
-        <!-- CONTENT (Scrollable) -->
-        <div class="overflow-y-auto flex-1 p-6 space-y-8 pb-32">
-
-            <!-- ACCORDION 1: DEPARTMENTS -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+                </svg> </button> </div> <!-- CONTENT (Scrollable) -->
+        <div class="overflow-y-auto flex-1 p-6 space-y-8 pb-32"> <!-- ACCORDION 1: DEPARTMENTS -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Departments
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Departments <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/car-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Car
-                        Audio & Starters</a>
-                    <a href="/marine-audio.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Marine & Powersports</a>
-                    <a href="/home-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Home
-                        Audio & Hi-Fi</a>
-                    <a href="/tv-video.html" class="block text-gray-400 hover:text-white transition-colors py-1">TV &
-                        Cinema</a>
-                    <a href="/brands.html" class="block text-gray-400 hover:text-white transition-colors py-1">Our
-                        Brands</a>
-                    <a href="/deals.html"
-                        class="block text-echoRed font-bold hover:text-white transition-colors py-1">Deals</a>
-                </div>
-            </details>
-
-            <!-- ACCORDION 2: SERVICES -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/car-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Car Audio & Starters</a> <a
+                        href="/marine-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Marine & Powersports</a> <a
+                        href="/home-audio.html" class="block text-gray-400 hover:text-white transition-colors py-1">Home
+                        Audio & Hi-Fi</a> <a href="/tv-video.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">TV & Cinema</a> <a
+                        href="/brands.html" class="block text-gray-400 hover:text-white transition-colors py-1">Our
+                        Brands</a> </div>
+            </details> <!-- ACCORDION 2: SERVICES -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Services
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Services <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/services-residential.html"
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/services-residential.html"
                         class="block text-gray-400 hover:text-white transition-colors py-1">Residential Integration</a>
                     <a href="/services-office.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Office & Boardroom</a>
-                    <a href="/services-retail.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Retail & Hospitality</a>
-                    <a href="/services-car-audio.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Office & Boardroom</a> <a
+                        href="/services-retail.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Retail & Hospitality</a> <a
+                        href="/services-car-audio.html"
                         class="block text-gray-400 hover:text-white transition-colors py-1">Vehicle Installations</a>
                 </div>
-            </details>
-
-            <!-- ACCORDION 3: SUPPORT -->
-            <details class="group/accordion border-b border-white/10 pb-4">
+            </details> <!-- ACCORDION 3: SUPPORT -->
+            <details data-scroll-spotlight class="group/accordion border-b border-white/10 pb-4">
                 <summary
                     class="flex justify-between items-center font-heading font-bold text-xl text-white cursor-pointer list-none select-none">
-                    Support
-                    <svg class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
+                    Support <svg
+                        class="w-5 h-5 text-echoRed transition-transform duration-300 group-open/accordion:rotate-180"
                         fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </summary>
-                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1">
-                    <a href="/financing.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Financing Application</a>
-                    <a href="/protection-plan.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Guaranteed Protection</a>
-                    <a href="/return-policy.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Return Policy</a>
-                    <a href="/privacy-statement.html"
-                        class="block text-gray-400 hover:text-white transition-colors py-1">Privacy Statement</a>
-                </div>
-            </details>
-
-            <!-- SECTION 4: VISIT US -->
+                    </svg> </summary>
+                <div class="mt-4 space-y-3 pl-4 border-l border-white/10 ml-1"> <a href="/financing.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Financing Application</a> <a
+                        href="/protection-plan.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Guaranteed Protection</a> <a
+                        href="/return-policy.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Return Policy</a> <a
+                        href="/privacy-statement.html"
+                        class="block text-gray-400 hover:text-white transition-colors py-1">Privacy Statement</a> </div>
+            </details> <!-- SECTION 4: VISIT US -->
             <div class="space-y-6 pt-2">
-                <div class="space-y-3">
-                    <a href="/about.html"
+                <div class="space-y-3"> <a href="/about.html"
                         class="block text-xl font-heading font-bold text-white hover:text-echoRed transition-colors">About
-                        Echo AVU</a>
-                    <a href="/contact.html"
+                        Echo AVU</a> <a href="/contact.html"
                         class="block text-xl font-heading font-bold text-white hover:text-echoRed transition-colors">Contact
-                        Support</a>
-                </div>
-
+                        Support</a> </div>
                 <div class="space-y-4 pt-4 border-t border-white/5">
                     <div>
-                        <p class="text-gray-400 text-sm">11101 – 100 St</p>
-                        <p class="text-gray-400 text-sm">Grande Prairie, AB T8V 2N2</p>
-                        <a href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
+                        <p class="text-gray-400 text-sm">11101 100 St</p>
+                        <p class="text-gray-400 text-sm">Grande Prairie, AB T8V 2N2</p> <a
+                            href="https://maps.google.com/?q=11101+100+St,+Grande+Prairie,+AB+T8V+2N2" target="_blank"
                             class="inline-block mt-2 text-echoRed font-bold text-sm tracking-wide uppercase hover:text-white transition-colors">
-                            Get Directions &rarr;
-                        </a>
-                    </div>
-                    <a href="tel:7805381333"
+                            Get Directions &rarr; </a>
+                    </div> <a href="tel:7805381333"
                         class="block text-3xl font-heading font-bold text-white hover:text-echoRed transition-colors">
-                        (780) 538-1333
-                    </a>
+                        (780) 538-1333 </a>
                 </div>
-            </div>
-
-            <!-- FOOTER -->
-            <div class="pt-8 mt-4 border-t border-white/10">
-                <p class="text-gray-600 text-xs text-center">&copy; 2026 Echo Audio Video Unlimited.</p>
-            </div>
-
-        </div>
-    </div>
-    <script>
-        // Mobile Menu Logic
-        document.addEventListener('DOMContentLoaded', () => {
-            const toggleBtn = document.getElementById('mobile-menu-toggle');
-            const closeBtn = document.getElementById('mobile-menu-close');
-            const overlay = document.getElementById('mobile-menu-overlay');
-            const body = document.body;
-
-            function toggleMenu() {
-                const isClosed = overlay.classList.contains('translate-x-full');
-                if (isClosed) {
-                    // Open Menu
-                    overlay.classList.remove('translate-x-full');
-                    if(toggleBtn) toggleBtn.classList.add('menu-open'); // For hamburger animation
-                    body.style.overflow = 'hidden'; // Prevent background scrolling
-                } else {
-                    // Close Menu
-                    overlay.classList.add('translate-x-full');
-                    if(toggleBtn) toggleBtn.classList.remove('menu-open');
-                    body.style.overflow = '';
-                }
-            }
-
-            if (toggleBtn) toggleBtn.addEventListener('click', toggleMenu);
-            if (closeBtn) closeBtn.addEventListener('click', toggleMenu);
-
-            // Optional: Close menu when clicking separate links inside (if meaningful for UX)
-            // const links = overlay.querySelectorAll('a');
-            // links.forEach(link => link.addEventListener('click', toggleMenu));
-        });
-    </script>
+            </div> <!-- INLINE MOBILE MENU SCRIPT -->
+            <script>      document.addEventListener('DOMContentLoaded', () => { const toggleBtn = document.getElementById('mobile-menu-toggle'); const closeBtn = document.getElementById('mobile-menu-close'); const overlay = document.getElementById('mobile-menu-overlay'); const body = document.body; function toggleMenu() { const isClosed = overlay.classList.contains('translate-x-full'); if (isClosed) { overlay.classList.remove('translate-x-full'); if (toggleBtn) toggleBtn.classList.add('menu-open'); body.style.overflow = 'hidden'; } else { overlay.classList.add('translate-x-full'); if (toggleBtn) toggleBtn.classList.remove('menu-open'); body.style.overflow = ''; } } if (toggleBtn) toggleBtn.addEventListener('click', toggleMenu); if (closeBtn) closeBtn.addEventListener('click', toggleMenu); });    </script>
+            <!-- MAIN JS (Global logic + Scroll Effects) -->
+            <script type="module" src="/main.js"></script>
 </body>
 
 </html>
-
